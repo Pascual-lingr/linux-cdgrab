@@ -26,9 +26,6 @@ echo "Copiando parches"
 
 cd ./PatchV10
 
-cp -f lingr10LectorCodigoHash.sh /usr/share/linux-cdgrab/parches
-cp -f Leeme-LectorCodigoHash.txt /usr/share/linux-cdgrab/parches
-
 cp -f lingr10lightscribepatch.sh /usr/share/linux-cdgrab/parches
 cp -f Leeme-soporte-lightscribe.txt /usr/share/linux-cdgrab/parches
 
