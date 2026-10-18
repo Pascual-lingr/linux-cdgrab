@@ -1,0 +1,281 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabMenu_API_idiom/lcdgrabUICentroControl.idiom
+# Mensajes en Esperanto para el Interfaz del Centro de Control
+# Traducción experimental, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# cab_config
+
+cab_config_MSG1="Agordo de Linux-cdgrab"
+
+# ayuda_IDE_MSG1
+
+ayuda_IDE_MSG1="Se vi ne konas la IDE kanalon por"
+ayuda_IDE_MSG2="via disko registrilo, vi povas trovi ĝin premante la literon t."
+ayuda_IDE_MSG3="Ekzemplo de IDE kanalo estas 0,0,0 aŭ 0,1,0."
+ayuda_IDE_MSG4="Vi ankaŭ povas specifi la aparaton respondan"
+ayuda_IDE_MSG5="al via disko registrilo. Se vi ne certas, premu d"
+ayuda_IDE_MSG6="por vidi la aparatojn listigitajn en la dosiero /etc/fstab."
+ayuda_IDE_MSG7="Ekzemploj de aparatoj estas /dev/hdd, /dev/hde, ktp."
+ayuda_IDE_MSG8="Vi ankaŭ povas listigi ĉiujn aparatojn enhavatajn"
+ayuda_IDE_MSG9="en la dosierujo /dev premante la literon l."
+ayuda_IDE_MSG10="Vi devas specifi aŭ la IDE kanalon aŭ la registrilan aparaton,"
+ayuda_IDE_MSG11="sed ne ambaŭ."
+
+# desinstalar
+
+desinstalar_MSG1="Linux-cdgrab estis malinstalita el via sistemo"
+
+# imprimir_variables
+
+imprimir_variables_MSG1="Registra rapido"
+imprimir_variables_MSG2="Kanalo IDE/SCSI aŭ registra aparato"
+imprimir_variables_MSG3="Disko legilo CD-ROM, DVD-ROM aŭ BD-ROM"
+imprimir_variables_MSG4="Aparato ATAPI"
+
+# imprimir_lcdgrabcfg
+
+imprimir_lcdgrabcfg_MSG1="Registra rapido"
+imprimir_lcdgrabcfg_MSG2="Kanalo IDE/SCSI aŭ registra aparato"
+imprimir_lcdgrabcfg_MSG3="Disko legilo CD-ROM, DVD-ROM aŭ BD-ROM"
+imprimir_lcdgrabcfg_MSG4="Aparato ATAPI"
+
+# chequeo_de_aplicaciones
+
+chequeo_de_aplicaciones_MSG1="Instalita"
+chequeo_de_aplicaciones_MSG2="NE INSTALITA"
+chequeo_de_aplicaciones_MSG3="Instali"
+chequeo_de_aplicaciones_MSG4="GRAVE:"
+chequeo_de_aplicaciones_MSG5="Instali la necesajn ilojn permesos al Linux-cdgrab plene funkcii"
+chequeo_de_aplicaciones_MSG6="Ĉiuj programoj postulataj de Linux-cdgrab estas instalitaj en via sistemo"
+chequeo_de_aplicaciones_MSG4B="AVIZO:"
+chequeo_de_aplicaciones_MSG5B="Mankas iloj trovitaj"
+chequeo_de_aplicaciones_MSG6B="Iloj instalitaj en la sistemo"
+
+# msgdefCANALATAPI
+
+msgdefCANALATAPI_MSG1="La valoro 0,0,0 estas defaŭlte atribuita al ĉi tiu variablo"
+msgdefCANALATAPI_MSG2="La agordodosiero estos skribita kun CANALATAPI = 0,0,0"
+
+# nuevo_lcdgrabcfg
+
+nuevo_lcdgrabcfg_MSG1="Agordodosiero aŭtomate generita de Linux-cdgrab."
+nuevo_lcdgrabcfg_MSG5="cdrecord ne estis trovita en la sistemo."
+nuevo_lcdgrabcfg_MSG6="Bonvolu instali la pakaĵon cdrtools."
+nuevo_lcdgrabcfg_MSG7="Vi povas daŭrigi la agordadon specifante la"
+nuevo_lcdgrabcfg_MSG8="bruligajn agordojn, se vi jam konas ilin."
+nuevo_lcdgrabcfg_MSG9="La komando cdrecord estas uzata por bruligi diskojn CD, DVD kaj BD."
+nuevo_lcdgrabcfg_MSG10="Ĉi tiuj opcioj ne funkcios ĝis la pakaĵo estos instalita."
+nuevo_lcdgrabcfg_MSG11="La ilo por skani disko unuojn, inkluzivita en ĉi tiu"
+nuevo_lcdgrabcfg_MSG12="agorda asistanto, ankaŭ ne funkcios."
+nuevo_lcdgrabcfg_MSG13="Linux-cdgrab postulas agordadon per la jenaj kvar paŝoj."
+nuevo_lcdgrabcfg_MSG14="Unua paŝo."
+nuevo_lcdgrabcfg_MSG15="Bruliga rapido"
+nuevo_lcdgrabcfg_MSG16="Nur nombro: 2, 4, 8, 16, 32... ktp."
+nuevo_lcdgrabcfg_MSG17="Dua paŝo."
+nuevo_lcdgrabcfg_MSG18="Kanalo IDE/SCSI aŭ bruliga aparato:"
+nuevo_lcdgrabcfg_MSG19="A -> helpo"
+nuevo_lcdgrabcfg_MSG20="Skanado..."
+nuevo_lcdgrabcfg_MSG21="Eraro dum skanado de la pordo IDE/SCSI."
+nuevo_lcdgrabcfg_MSG22="cdrecord ne trovita."
+nuevo_lcdgrabcfg_MSG23="Tria paŝo."
+nuevo_lcdgrabcfg_MSG24="Aparato CD-ROM, DVD-ROM aŭ BD-ROM"
+nuevo_lcdgrabcfg_MSG25="L -> Listigi disponeblajn aparatojn"
+nuevo_lcdgrabcfg_MSG26="Skanado..."
+nuevo_lcdgrabcfg_MSG27="Haveno IDE/SCSI skanita"
+nuevo_lcdgrabcfg_MSG28="Aparato uzota de cdrecord per dev=ATAPI por plursedanca registrado"
+nuevo_lcdgrabcfg_MSG30="La aparato uzas nomformaton kiel 0,0,0 aŭ 1,0,0, ktp."
+nuevo_lcdgrabcfg_MSG31="Indiku la aparaton por voki cdrecord por plursedancaj KD oj: "
+nuevo_lcdgrabcfg_MSG32="Agordo malĝustas por CANALATAPI"
+nuevo_lcdgrabcfg_MSG33="Eraro dum skanado de haveno IDE/SCSI"
+nuevo_lcdgrabcfg_MSG34="cdrecord ne trovita"
+nuevo_lcdgrabcfg_MSG36="Agorddosiero aŭtomate generita de Linux-cdgrab."
+nuevo_lcdgrabcfg_MSG37="AGORDO DE LINUX-CDGRAB FINITA"
+
+# colores
+
+colores_MSG1="Kolorlisto ne trovita"
+colores_MSG2="Ŝargado de defaŭltaj koloroj"
+colores_MSG3="Elektu novan kolorskemon por la interfaco de LINUX-CDGRAB"
+colores_MSG4="Nigra tiparo"
+colores_MSG5="Norma hela tiparo"
+colores_MSG6="Nigra fonkoloro"
+colores_MSG7="Ruĝa tiparo"
+colores_MSG8="Hela nigra tiparo"
+colores_MSG9="Ruĝa fonkoloro"
+colores_MSG10="Verda tiparo"
+colores_MSG11="Hela ruĝa tiparo"
+colores_MSG12="Verda fonkoloro"
+colores_MSG13="Flava tiparo"
+colores_MSG14="Hela verda tiparo"
+colores_MSG15="Oranĝkolora fono"
+colores_MSG16="Blua tiparo"
+colores_MSG17="Hela flava tiparo"
+colores_MSG18="Blua fonkoloro"
+colores_MSG19="Purpuro roza tiparo"
+colores_MSG20="Hela blua tiparo"
+colores_MSG21="MAGENTA FONA KOLORO"
+colores_MSG22="CIANA TIPARO"
+colores_MSG23="HELE MAGENTA TIPARO"
+colores_MSG24="CIANA FONA KOLORO"
+colores_MSG25="GRIZA TIPARO"
+colores_MSG26="CIANA FONA KOLORO"
+colores_MSG27="HELE CIANA TIPARO"
+colores_MSG28="GRIZA FONA KOLORO"
+colores_MSG29="DEFAŬLTA TIPARO"
+colores_MSG30="HELE BLANKA TIPARO"
+colores_MSG31="DEFAŬLTA FONA KOLORO"
+colores_MSG32="Kolornumero de tiparo: "
+colores_MSG33="Kolornumero de fono: "
+colores_MSG34="Kolornumero de averta mesaĝo: "
+colores_MSG35="Kolornumero de etikeda mesaĝo: "
+colores_MSG36="Kolornumero por sukcese finitaj procezoj "
+colores_MSG37="Kolornumero por procezoj finitaj kun eraroj: "
+colores_MSG38="Nova skemo por LINUX-CDGRAB"
+colores_MSG39="ĜENERALA KOLORO DE TIPARO"
+colores_MSG40="ETIKEDOJ"
+colores_MSG41="AVERTOJ"
+colores_MSG42="SUKCESO"
+colores_MSG43="ERARO"
+colores_MSG44="FONA KOLORO"
+
+# cambiar_esquema_de_color
+
+cambiar_esquema_de_color_MSG1="Listo de disponeblaj koloroj:"
+cambiar_esquema_de_color_MSG2="#####Kolorskemoj#######"
+cambiar_esquema_de_color_MSG3="-----------------------"
+cambiar_esquema_de_color_MSG4="Kolora Menuo"
+cambiar_esquema_de_color_MSG5="Fiasko"
+cambiar_esquema_de_color_MSG6="Etikedoj"
+cambiar_esquema_de_color_MSG6b="Avertoj"
+cambiar_esquema_de_color_MSG7="Kolora Menuo Bone Etikedoj pri Fiasko Avertoj"
+cambiar_esquema_de_color_MSG8="Enigu la novan kolornumeron:"
+cambiar_esquema_de_color_MSG9="NEVALIDA OPCIO"
+cambiar_esquema_de_color_MSG10="AJRO DEFORTAJ KOLOROJ."
+cambiar_esquema_de_color_MSG11=" FONDO = BLUA_FONDO"
+cambiar_esquema_de_color_MSG12=" TIPARO = BLANKO"
+cambiar_esquema_de_color_MSG13=" AVERTOJ = BRILA FLAVO"
+cambiar_esquema_de_color_MSG14=" ERAROJ = BRIGLA RUĜA"
+cambiar_esquema_de_color_MSG15=" ERAROJ = BRIGLA RUĜA"
+cambiar_esquema_de_color_MSG16=" SUCCESOJ = HILVERDA"
+cambiar_esquema_de_color_MSG17=" LABELS = BRIGHT CYAN"
+
+# cambia_lector
+
+cambia_lector_MSG1="AGORDO DE MEDIO POR OPTIKAJ DISKILOJ"
+cambia_lector_MSG2="Aktuala aparato asociita kun CD-ROM, DVD-ROM aŭ BD-ROM"
+cambia_lector_MSG3="Aktuala aparato asociita kun la KD/DVD/BD registrilo"
+cambia_lector_MSG4="Aktuala aparato asociita kun la parametro dev=ATAPI"
+cambia_lector_MSG5="(subteno de plursedanca registrado por cdrecord)"
+cambia_lector_MSG6="Elektu la ŝanĝendan aparaton."
+cambia_lector_MSG7="Enigu opcion:"
+cambia_lector_MSG8="Enigu la nomon de la nova aparato"
+cambia_lector_MSG9="ne respondas al blok aparato"
+cambia_lector_MSG10="Aparato"
+cambia_lector_MSG11="defaŭlte asignita"
+cambia_lector_MSG12="La nova aparato estas:"
+cambia_lector_MSG13="Ne ĉiuj versioj de cdrecord akceptas blok aparaton kiel parametron por registrado"
+cambia_lector_MSG14="Enigu la nomon de la nova ATAPI aparato"
+cambia_lector_MSG15="La agordo estas malĝusta por CANALATAPI"
+cambia_lector_MSG16="0,0,0 estas defaŭlte asignita al ĉi tiu variablo"
+cambia_lector_MSG17="La agordodosiero estos skribita kun CANALATAPI = 0,0,0"
+cambia_lector_MSG18="La nova aparato estas:"
+cambia_lector_MSG19="NENIUJ ŜANĜOJ FARITAJ AL LA APARATOJ"
+cambia_lector_MSG4B="Eksporti valorojn el la agordodosiero"
+cambia_lector_MSG4C="ĈI TIUJ VALOROJ ESTIS RAPORTITAJ AL LA MEDIO:"
+
+# cambia_generador_isocd
+
+cambia_generador_isocd_MSG1="El ĉi tiu menuo, vi povas elekti, kiu ilo"
+cambia_generador_isocd_MSG2=" estos uzata por krei ISO-9660 bildojn"
+cambia_generador_isocd_MSG3=" el KD oj en la optika disko legilo."
+cambia_generador_isocd_MSG4="Nuna agordo:"
+cambia_generador_isocd_MSG5="Uzi dd (komponanto de GNU coreutils)"
+cambia_generador_isocd_MSG6="Uzi readcd (komponanto de cdrtools)"
+cambia_generador_isocd_MSG7="Antaŭa menuo."
+cambia_generador_isocd_MSG8="Elektu opcion:"
+cambia_generador_isocd_MSG9="Uzado de dd kiel la ISO kreilo."
+cambia_generador_isocd_MSG10="Uzado de readcd kiel la ISO kreilo."
+
+# establecer_hfs_iso
+
+establecer_hfs_iso_MSG1="Agordi HFS metadatumojn kune kun Rock Ridge kaj Joliet"
+establecer_hfs_iso_MSG2="Uzi nur metadatumojn de Rock Ridge kaj Joliet"
+establecer_hfs_iso_MSG3="Antaŭa menuo."
+establecer_hfs_iso_MSG4="Elektu opcion:"
+establecer_hfs_iso_MSG5="Uzante metadatumojn de HFS, Rock Ridge kaj Joliet"
+establecer_hfs_iso_MSG6="Uzante metadatumojn de Rock Ridge kaj Joliet"
+
+# cambia_notificaciones
+
+cambia_notificaciones_MSG1="Nuna sciiga sistemo"
+cambia_notificaciones_MSG2A="GNOME grafika interfaco"
+cambia_notificaciones_MSG2B="KDE grafika interfaco"
+cambia_notificaciones_MSG2="ncurses interfaco"
+cambia_notificaciones_MSG3="Tekst bazita interfaco"
+cambia_notificaciones_MSG4="Eliro"
+cambia_notificaciones_MSG5="Elektu opcion:"
+cambia_notificaciones_MSG6="Uzante dialoginterfacon"
+cambia_notidicaciones_MSG6B="Uzante zenity interfacon"
+cambia_notidicaciones_MSG6C="Uzante kdialog interfacon"
+cambia_notificaciones_MSG7="dialoga komando ne trovita"
+cambia_notificaciones_MSG8="Uzante tekst bazitan interfacon"
+
+# cambiar_idioma_UI
+
+cambiar_idioma_UI_MSG0="Nuna lingvo:"
+cambiar_idioma_UI_MSG1="Nune disponeblaj lingvoj:"
+cambiar_idioma_UI_MSG2="Entajpu la nomon de la uzenda lingvo"
+cambiar_idioma_UI_MSG3="en la interfaco de la aplikaĵo:"
+cambiar_idioma_UI_MSG4="La nova lingvo estas:"
+cambiar_idioma_UI_MSG5="Restartigu LINUX-CDGRAB"
+
+# seleccion_gestor_archivos
+
+seleccion_gestor_archivos_MSG1="Nuna agordo"
+seleccion_gestor_archivos_MSG2="Uzu mc"
+seleccion_gestor_archivos_MSG3="Uzu integran tekstadministradon"
+seleccion_gestor_archivos_MSG4="mc ne estas instalita en la sistemo"
+seleccion_gestor_archivos_MSG5="Defaŭlte al integra tekstadministranto"
+seleccion_gestor_archivos_MSG6="mc utilo"
+seleccion_gestor_archivos_MSG7="Integra Teksto"
+
+# centro_de_control
+
+centro_de_control_MSG1="REGULIGA CENTRO"
+centro_de_control_MSG2="Nova agordo"
+centro_de_control_MSG3="Forigi agordan dosieron"
+centro_de_control_MSG4="Montri agordan dosieron kaj nunajn agordojn"
+centro_de_control_MSG5="AGORDOJ DE LA AGORDA DOSIERO:"
+centro_de_control_MSG5B="NUNA AGORDO UZATA EN LA MEDIO:"
+centro_de_control_MSG6="Ŝanĝi optikan diskon"
+centro_de_control_MSG7="Kontroli instalitajn programojn"
+centro_de_control_MSG8="Skani havenon IDE/SCSI per cdrecord"
+centro_de_control_MSG8C="Skani havenon IDE/SCSI per cdrskin"
+centro_de_control_MSG8B="Listigi sistem instalitajn disko unuojn per cdrskin"
+centro_de_control_MSG9="Ŝanĝi ilon por kreado de ISO (el CD)"
+centro_de_control_MSG9B="Agordi HFS metadatumojn por ISO-9660"
+centro_de_control_MSG10="Ŝanĝi uzant interfacon"
+centro_de_control_MSG10b="Ŝanĝi koloron"
+centro_de_control_MSG10c="Ŝanĝi interfacan lingvon"
+centro_de_control_MSG11="Ŝanĝi dosier administrilon"
+centro_de_control_MSG11B="Malinstali programon"
+centro_de_control_MSG12="Enigu opcion: "
+centro_de_control_MSG13="AGORDA DOSIERO NE EKZISTAS"
+centro_de_control_MSG14="DOSIERO NE TROVITA: AGORDO"
+centro_de_control_MSG15="Skanado"
+centro_de_control_MSG16="Haveno IDE/SCSI skanita"
+centro_de_control_MSG17="Eraro dum skanado de haveno IDE/SCSI"
+centro_de_control_MSG18="Elektu kolorskemon"
+centro_de_control_MSG19="Elektu proprajn kolorojn"
+centro_de_control_MSG20="Antaŭa menuo"
+centro_de_control_MSG21="Elektu opcion: "
+centro_de_control_MSG22="Agordodosiero ne ekzistas"
+centro_de_control_MSG23="Agordodosiero ne trovita"
+centro_de_control_MSG24="Elektu kolorskemon"
+centro_de_control_MSG25="Elektu proprajn kolorojn"
+centro_de_control_MSG26="Nevalida opcio"

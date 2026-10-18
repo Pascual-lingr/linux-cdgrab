@@ -1,0 +1,75 @@
+# Idioma Esperanto para soporte ReiserFS en LINUX-CDGRAB 1.0
+# Traducción experimental, generado con Google Translate
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo la misma licencia que Linux-cdgrab 1.0 (GPL v2)
+
+# presskey
+
+presskey_MSG1="Pulse INTRO para continuar..."
+
+# cabecera_interfaz
+
+cabecera_interfaz_MSG1="======================================"
+cabecera_interfaz_MSG2="LINUX-CDGRAB 1.0 subtenas ReiserFS on."
+cabecera_interfaz_MSG3="======================================"
+
+# formatear_disco_reiserfs
+
+formatear_disco_reiserfs_MSG1="Eligo de la komando mount:"
+formatear_disco_reiserfs_MSG2="Indiku la blok aparaton por formatigi: "
+formatear_disco_reiserfs_MSG3="Aparato sukcese formatigita"
+formatear_disco_reiserfs_MSG4="Eraro dum formatigado de la aparato"
+formatear_disco_reiserfs_MSG5="PROCEZO FINITA"
+formatear_disco_reiserfs_MSG6="Malmunto de la aparato..."
+formatear_disco_reiserfs_MSG7="Formatigado de la disko per ReiserFS..."
+formatear_disco_reiserfs_MSG8="Ekzekutado"
+
+# formatear_img_reiserfs
+
+formatear_img_reiserfs_MSG1="Sukcese formatita"
+formatear_img_reiserfs_MSG2="Eraro dum formatado de la malplena dosiero"
+formatear_img_reiserfs_MSG3="Generado de malplena dosiero..."
+formatear_img_reiserfs_MSG4="Plenumado"
+formatear_img_reiserfs_MSG5="Formatado de malplena dosiero al ReiserFS..."
+formatear_img_reiserfs_MSG6="Generado de malplena dosiero kun propra grandeco"
+formatear_img_reiserfs_MSG7="Indiku la grandecon de la generota malplena dosiero (nur nombra valoro):"
+formatear_img_reiserfs_MSG8="Unuoj de spaco por generi la malplenan dosieron:"
+formatear_img_reiserfs_MSG9="Indiku la uzotan unuon de spaco: "
+formatear_img_reiserfs_MSG10="Eraro dum indiko de la grandec-unuo"
+formatear_img_reiserfs_MSG11="Valoro de blok grandeco:"
+formatear_img_reiserfs_MSG12="Kvanto da spaco por la malplena dosiero:"
+formatear_img_reiserfs_MSG13="Kalkulita valoro en bajtoj:"
+formatear_img_reiserfs_MSG14="Kalkulita valoro por la kvanto:"
+
+# m_img_CDDVDBD_reiserfs
+
+m_img_CDDVDBD_reiserfs_MSG1="Krei bildon por CD-R/RW (702 MB)"
+m_img_CDDVDBD_reiserfs_MSG2="Krei bildon por DVD+RW (4 GB)"
+m_img_CDDVDBD_reiserfs_MSG3="Krei bildon por DVD+RW/DL (8 GB)"
+m_img_CDDVDBD_reiserfs_MSG4="Krei bildon por BD-R/RE (25 GB)"
+m_img_CDDVDBD_reiserfs_MSG5="Krei bilddosieron kun propra grandeco"
+
+# imgr_tmp
+
+imgr_tmp_MSG0="Eliri"
+imgr_tmp_MSG1="Forigi ĉiujn bilddosierojn de tipo reiserfs"
+imgr_tmp_MSG2="Munti aŭ malmunti bilddosieron"
+imgr_tmp_MSG3="Bilddosieroj en"
+imgr_tmp_MSG4="Elektu opcion"
+imgr_tmp_MSG5="Bilddosieroj forigitaj"
+imgr_tmp_MSG6="Munti bildon"
+imgr_tmp_MSG7="Malmunti bildon"
+imgr_tmp_MSG8="Bildo muntita"
+imgr_tmp_MSG9="Bildo malmuntita"
+imgr_tmp_MSG10="Nevalida opcio"
+imgr_tmp_MSG11="Indiku la muntendan aŭ malmuntendan bildon:"
+imgr_tmp_MSG12="Eraro dum muntado de la bildo"
+imgr_tmp_MSG13="Eraro dum malmuntado de la bildo"
+
+############################ MAIN ##############################
+
+lingr10reiserfspatch_MSG1="Formatigi diskon per ReiserFS"
+lingr10reiserfspatch_MSG2="Krei ReiserFS bildon por CD/DVD/BD"
+lingr10reiserfspatch_MSG3="Operacioj pri ReiserFS bildoj"
+lingr10reiserfspatch_MSG4="Nevalida opcio"
+lingr10reiserfspatch_MSG0="Eliri"

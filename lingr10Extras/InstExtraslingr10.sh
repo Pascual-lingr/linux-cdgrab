@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # InstExtraslingr10.sh; Pascual Martínez Cruz
-# Instalación de los extras para LINUX-CDGRAB 1.0
+# Instalación de extras para LINUX-CDGRAB 1.0
 # Instala los parches e idiomas experimentales.
 # Distribuir bajo licencia GPL v2.
 
@@ -98,6 +98,7 @@ cp -f ./ExAlbanian/lingr10lightscribepatch.idiom /usr/share/linux-cdgrab/lcdgrab
 cp -f ./ExTamazightTifinagh/lingr10lightscribepatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10lightscribepatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10lightscribepatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10lightscribepatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -155,6 +156,7 @@ cp -f ./ExAlbanian/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI
 cp -f ./ExTamazightTifinagh/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10reiserfspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -212,6 +214,7 @@ cp -f ./ExAlbanian/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdg
 cp -f ./ExTamazightTifinagh/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10ConversionNRG_2_ISO.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -268,6 +271,7 @@ cp -f ./ExAlbanian/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idi
 cp -f ./ExTamazightTifinagh/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10f2fspatch.idiom /usr/share/linux-cdgrab/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 echo "Parches instalados"
 echo "------- INSTALACION DE COMPLEMENTOS EXTRA FINALIZADA --------"
@@ -292,9 +296,6 @@ cd ..
 echo "Copiando parches"
 
 cd ./PatchV10
-
-cp -f lingr10LectorCodigoHash.sh /Programs/linux-cdgrab-1.0/parches/
-cp -f Leeme-LectorCodigoHash.txt /Programs/linux-cdgrab-1.0/parches/
 
 cp -f lingr10lightscribepatch.sh /Programs/linux-cdgrab-1.0/parches/
 cp -f Leeme-soporte-lightscribe.txt /Programs/linux-cdgrab-1.0/parches/
@@ -368,6 +369,7 @@ cp -f ./ExAlbanian/lingr10lightscribepatch.idiom /Programs/linux-cdgrab-1.0/lcdg
 cp -f ./ExTamazightTifinagh/lingr10lightscribepatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10lightscribepatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10lightscribepatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10lightscribepatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -424,6 +426,7 @@ cp -f ./ExAlbanian/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrab
 cp -f ./ExTamazightTifinagh/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10reiserfspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -480,6 +483,7 @@ cp -f ./ExAlbanian/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/l
 cp -f ./ExTamazightTifinagh/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10ConversionNRG_2_ISO.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 cp -f ./Español/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/Español/lcdgrabparches_idiom
 cp -f ./EspDefNA/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/EspDefNA/lcdgrabparches_idiom
@@ -536,6 +540,7 @@ cp -f ./ExAlbanian/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_
 cp -f ./ExTamazightTifinagh/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExTamazightTifinagh/lcdgrabparches_idiom
 cp -f ./ExBulgarian/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExBulgarian/lcdgrabparches_idiom
 cp -f ./ExSinghalese/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExSinghalese/lcdgrabparches_idiom
+cp -f ./ExEsperanto/lingr10f2fspatch.idiom /Programs/linux-cdgrab-1.0/lcdgrabAPI_idiom/ExEsperanto/lcdgrabparches_idiom
 
 echo "Parches instalados"
 echo "------- INSTALACION DE COMPLEMENTOS EXTRA FINALIZADA --------"

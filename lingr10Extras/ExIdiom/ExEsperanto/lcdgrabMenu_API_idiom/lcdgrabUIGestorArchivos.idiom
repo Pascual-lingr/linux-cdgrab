@@ -1,0 +1,56 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIGestorArchivos.idiom
+# Mensajes en Esperanto para el gestor de archivos
+# Traducción experimental, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# ayuda_gestor_de_archivos
+
+ayuda_gestor_de_archivos_MSG1="****************************** Navigaj opcioj ****************************"
+ayuda_gestor_de_archivos_MSG2="Navigi en la dosiersistemo."
+ayuda_gestor_de_archivos_MSG3="X --> Eliri"
+ayuda_gestor_de_archivos_MSG4="A --> Antaŭa dosierujo"
+ayuda_gestor_de_archivos_MSG5="B --> Sekva dosierujo"
+ayuda_gestor_de_archivos_MSG6="Agoj pri dosieroj kaj dosierujoj."
+ayuda_gestor_de_archivos_MSG7="C --> Kopii dosieron"
+ayuda_gestor_de_archivos_MSG8="M --> Movi dosieron"
+ayuda_gestor_de_archivos_MSG9="CD --> Kopii dosierujon"
+ayuda_gestor_de_archivos_MSG10="MD --> Movi dosierujon"
+ayuda_gestor_de_archivos_MSG11="Kunpremaj agoj por dosieroj kaj dosierujoj."
+ayuda_gestor_de_archivosMSG12="Z --> Kunpremi dosieron"
+ayuda_gestor_de_archivos_MSG13="DZ --> Malkunpremi dosieron"
+ayuda_gestor_de_archivos_MSG14="EZ --> Krei pakaĵon .tar.gz aŭ .tar.bz2"
+ayuda_gestor_de_archivos_MSG15="DEZ --> Elpaki pakaĵon .tar.gz aŭ .tar.bz2"
+ayuda_gestor_de_archivos_MSG16="*************************************************************************"
+
+# gestor_de_archivos
+
+gestor_de_archivos_MSG0="Nuna aktiva dosierujo"
+gestor_de_archivos_MSG0B="Dosieroj en"
+gestor_de_archivos_MSG1="============================= Navigaj opcioj ============================"
+gestor_de_archivos_MSG2="=X -- A -- B -- C -- M -- CD -- MD -- Z -- DZ -- EZ -- DEZ | H --> Helpo="
+gestor_de_archivos_MSG3="========================================================================="
+gestor_de_archivos_MSG4="Enigu opcion"
+gestor_de_archivos_MSG5="Enigu la dosierujon"
+gestor_de_archivos_MSG6="Enigu la fontdosieron"
+gestor_de_archivos_MSG7="Enigu la celdosieron"
+gestor_de_archivos_MSG8="Dosiero kopiita sukcese"
+gestor_de_archivos_MSG9="Eraro dum kopiado de la dosiero"
+gestor_de_archivos_MSG10="Enigu la fontdosieron"
+gestor_de_archivos_MSG11="Enigu la celdosieron"
+gestor_de_archivos_MSG12="Dosiero movita sukcese"
+gestor_de_archivos_MSG13="Eraro dum movo de la dosiero"
+gestor_de_archivos_MSG14="Enigu la fontdosierujon"
+gestor_de_archivos_MSG15="Enigu la cel dosierujon"
+gestor_de_archivos_MSG16="Dosierujo kopiita sukcese"
+gestor_de_archivos_MSG17="Eraro dum kopiado de la dosierujo"
+gestor_de_archivos_MSG18="Enigu la fontdosierujon"
+gestor_de_archivos_MSG19="Enigu la cel dosierujon"
+gestor_de_archivos_MSG20="Dosierujo movita sukcese"
+gestor_de_archivos_MSG21="Eraro dum movo de la dosierujo"
+gestor_de_archivos_MSG22="DOSIERO POR KOMPRI"
+gestor_de_archivos_MSG23="Specigu la dosiervojon"

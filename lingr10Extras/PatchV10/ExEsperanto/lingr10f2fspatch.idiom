@@ -1,0 +1,73 @@
+# Idioma Esperanto para el soporte de F2FS en LINUX-CDGRAB 1.0
+# Traducción experimental, generado con Google Translate
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo la misma licencia que Linux-cdgrab 1.0 (GPL v2)
+
+# presskey
+
+presskey_MSG1="Premu ENTER por daŭrigi..."
+
+# cabecera_interfaz
+
+cabecera_interfaz_MSG1="====================================="
+cabecera_interfaz_MSG2="SUBTENO DE F2FS POR LINUX-CDGRAB 1.0."
+
+# creditos
+
+creditos_DESC="Subteno por fulmmemoraj formatoj en linux-cdgrab"
+
+# formatear_disco_F2FS
+
+formatear_disco_F2FS_MSG1="Eligo de la munta komando:"
+formatear_disco_F2FS_MSG2="Indiku la blokan aparaton por formati: "
+formatear_disco_F2FS_MSG3="Aparato sukcese formatita"
+formatear_disco_F2FS_MSG4="Eraro dum formatado de la aparato"
+formatear_disco_F2FS_MSG5="PROCEZO FINITA"
+formatear_disco_F2FS_MSG6="Malmuntado de la aparato..."
+formatear_disco_F2FS_MSG7="Formatado de la disko al F2FS..."
+formatear_disco_F2FS_MSG8="Plenumado"
+
+# formatear_img_F2FS
+
+formatear_img_F2FS_MSG1="Sukcese formatita"
+formatear_img_F2FS_MSG2="Eraro dum formatado de la malplena dosiero"
+formatear_img_F2FS_MSG3="Generado de malplena dosiero..."
+formatear_img_F2FS_MSG4="Plenumado"
+formatear_img_F2FS_MSG5="Formatado de malplena dosiero al F2FS..."
+formatear_img_F2FS_MSG6="Generado de malplena dosiero kun propra grandeco"
+formatear_img_F2FS_MSG7="Indiku la grandecon de la generota malplena dosiero (nur nombra valoro):"
+formatear_img_F2FS_MSG8="Unuoj de spaco por generi la malplenan dosieron:"
+formatear_img_F2FS_MSG9="Indiku la uzotan unuon de spaco: "
+formatear_img_F2FS_MSG10="Eraro dum indiko de la unuo de grandeco"
+formatear_img_F2FS_MSG11="Valoro de blok grandeco:"
+formatear_img_F2FS_MSG12="Kvanto da spaco por la malplena dosiero:"
+formatear_img_F2FS_MSG13="Kalkulita valoro en bajtoj:"
+formatear_img_F2FS_MSG14="Kalkulita valoro por la kvanto:"
+formatear_img_F2FS_MSG15="Procezo nuligita. Bild grandeco ne rekonita."
+
+# imgr_tmp
+
+imgr_tmp_MSG0="Eliri"
+imgr_tmp_MSG1="Forigi ĉiujn F2FS bilddosierojn"
+imgr_tmp_MSG2="Munti aŭ malmunti bilddosieron"
+imgr_tmp_MSG3="Bilddosieroj en"
+imgr_tmp_MSG4="Elektu opcion"
+imgr_tmp_MSG5="Bilddosieroj forigitaj"
+imgr_tmp_MSG6="Munti bildon"
+imgr_tmp_MSG7="Malmunti bildon"
+imgr_tmp_MSG8="Bildo muntita"
+imgr_tmp_MSG9="Bildo malmuntita"
+imgr_tmp_MSG10="Nevalida opcio"
+imgr_tmp_MSG11="Indiku la bildon por munti aŭ malmunti:"
+imgr_tmp_MSG12="Eraro dum muntado de la bildo"
+imgr_tmp_MSG13="Eraro dum malmuntado de la bildo"
+
+############################ MAIN ##############################
+
+lingr10F2FSpatch_MSG0="Eliri."
+lingr10F2FSpatch_MSG1="Formatigi la flash memoron al F2FS."
+lingr10F2FSpatch_MSG2="Krei F2FS bilddosieron."
+lingr10F2FSpatch_MSG3="Operacioj pri F2FS bildoj."
+lingr10F2FSpatch_MSG4="Pri."
+lingr10F2FSpatch_MSG5="Nevalida opcio"
+

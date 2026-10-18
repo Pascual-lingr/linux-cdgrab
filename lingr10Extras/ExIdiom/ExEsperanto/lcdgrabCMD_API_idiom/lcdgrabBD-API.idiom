@@ -1,0 +1,46 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idiom/lcdgrabBD-API.idiom
+# Mensajes en Esperanto para el API de grabación en BD.
+# Traducción experimental, generado con Google Translate.
+# 
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+#########################################################
+#################### dvd+-rw-tools ######################
+#########################################################
+
+# grabar_ISO_BD
+
+grabar_ISO_BD_MSG1="Bildo ISO-9660 sukcese surbendigita al Blu-ray disko"
+grabar_ISO_BD_MSG2="Eraro dum surbendigo de bildo al Blu-ray disko"
+grabar_ISO_BD_MSG3="Bildo ISO-9660 sur BD"
+grabar_ISO_BD_MSG4="Indiku la vojon al la surbendigenda bildo ISO-9660:"
+
+#########################################################
+################# cdrecord-ProDVD-ProBD #################
+#########################################################
+
+# bd_datos
+
+bd_datos_MSG1="Dosieroj kaj dosierujoj por krei la .iso bildon"
+bd_datos_MSG2="Etikedo de BD"
+bd_datos_MSG3="Enigu nomon por la BD:"
+bd_datos_MSG4="Lanĉado de dosier administrilo:"
+bd_datos_MSG5="	KREADO DE LA BILDO . . ."
+bd_datos_MSG6="ekzekutado"
+bd_datos_MSG7="ISO-9660 bildo kreita ĉe"
+bd_datos_MSG8="		Registrado de BD"
+bd_datos_MSG13="Forigo de la bildo..."
+
+#########################################################
+####################### libburnia #######################
+#########################################################
+
+# borrar_BDRE_lb
+
+borrar_BDRE_lb_MSG1="Formatado aŭ forviŝado okazas laŭ la stato de la disko"
+borrar_BDRE_lb_MSG2="BD-RE sukcese forviŝita!!"
+borrar_BDRE_lb_MSG3="Eraro dum forviŝado de BD-RE"

@@ -1,0 +1,44 @@
+#########################################################
+# lcdgrabAPI_idion/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIUnidadesDisco.idiom
+# Mensajes en Esperanto para el Interfaz sobre dispositivo de bloque
+# Traducción experimental, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# MenuDispositivosBloque
+
+MenuDispositivosBloque_MSG1="Operacioj de disk unuo"
+MenuDispositivosBloque_KDE_MSG1="$MenuDispositivosBloque_MSG1"
+MenuDispositivosBloque_MSG2="------------------------- GRAVA -------------------------"
+MenuDispositivosBloque_MSG3="+ Ne plenumu skribajn operaciojn sur malmolaj diskoj "
+MenuDispositivosBloque_MSG4="+ sur diskparticioj enhavantaj restaŭrajn bildojn, "
+MenuDispositivosBloque_MSG5="+ ekstartajn particiojn, aŭ la operaciuman "
+MenuDispositivosBloque_MSG6="+ particion mem."
+MenuDispositivosBloque_MSG7="+ Misuzo de la skribaj opcioj en ĉi tiu menuo "
+MenuDispositivosBloque_MSG8="+ povas kaŭzi sisteman katastrofon."
+MenuDispositivosBloque_MSG9="+ Uzu singarde. Uzu je via propra risko."
+MenuDispositivosBloque_MSG10="--------------------- VERKADO --------------------"
+MenuDispositivosBloque_MSG11="Skribi bilddosieron al diskunuo"
+MenuDispositivosBloque_MSG11B="Skribi ISO  aŭ IMG bildon (ekŝargeblan) al poŝmemoro aŭ USB disko"
+MenuDispositivosBloque_MSG11C="Ne ĉiuj instal sistemoj estas subtenataj."
+MenuDispositivosBloque_MSG12="Formatigi diskunuon per denaska dosiersistemo de Linux aŭ Windows"
+MenuDispositivosBloque_MSG13="--------------------- LEGADO ---------------------"
+MenuDispositivosBloque_MSG14="Krei .img bildon el disk unuo"
+MenuDispositivosBloque_MSG15="Antaŭa menuo"
+MenuDispositivosBloque_MSG16="Elektu opcion"
+
+# UIFormatearUnidad_linuxfs
+
+UIFormatearUnidad_linuxfs_MSG1="---------------------------- GRAVA -------------------------------"
+UIFormatearUnidad_linuxfs_MSG2="+ Formatas la diskon per dosiersistemo uzata ĉe aparatoj"
+UIFormatearUnidad_linuxfs_MSG2B="+ aŭ diskoparticioj."
+UIFormatearUnidad_linuxfs_MSG3="+ Ĉi tiu opcio forigos ĉiujn ekzistantajn datumojn sur la disko."
+UIFormatearUnidad_linuxfs_MSG4="+ Forpreneblaj diskoj formatitaj per dosiersistemo"
+UIFormatearUnidad_linuxfs_MSG5="+ denaska al Linukso estos alireblaj nur per tiu operaciumo."
+UIFormatearUnidad_linuxfs_MSG6="+ Uzu singarde; uzu je via propra risko."
+UIFormatearUnidad_linuxfs_MSG7="------------------------------------------------------------------"
+UIFormatearUnidad_linuxfs_MSG8="Premu la klavon C por daŭrigi; (la procezo estos nuligita, se alia opcio estos elektita)"
+

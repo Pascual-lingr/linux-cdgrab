@@ -1,0 +1,136 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API/lcdgrabMainMenu.idiom
+# Mensajes de texto para las funciones del programa principal
+# Traducción experimental, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# ayuda
+
+ayuda_MSG1="Linux-cdgrab ne povas trovi la tekstredaktilon vi"
+ayuda_MSG2="Entajpu la nomon de tekstredaktilo instalita en via sistemo"
+ayuda_MSG3="Neniu instalita redaktilo trovita"
+
+# creacion_de_mnt
+
+creacion_de_mnt_MSG1="Dosiero aŭtomate generita de LINUX-CDGRAB 1.0"
+creacion_de_mnt_MSG2="Ĉi tiu dosiero, kune kun la dosierujo"
+creacion_de_mnt_MSG3="estis aŭtomate generitaj"
+creacion_de_mnt_MSG4="de la aplikaĵo Linux-cdgrab, kiam ĝi detektis, ke al via Linukso distribuaĵo mankas"
+creacion_de_mnt_MSG5="la dosierujo"
+creacion_de_mnt_MSG6="Linux-cdgrab uzas ĉi tiun dosierujon por munti vian legilon de CD-ROM/DVD-ROM/BD-ROM"
+creacion_de_mnt_MSG7="La dosierujo"
+creacion_de_mnt_MSG8="ne estos forigita se Linux-cdgrab estos malinstalita, ĉar ĝi estas tipe la"
+creacion_de_mnt_MSG9="defaŭlta muntpunkto por /dev/cdrom en la plej multaj Linukso distribuaĵoj."
+creacion_de_mnt_MSG10="Se via distribuaĵo uzas alian dosierujon por munti la aparaton /dev/cdrom,"
+creacion_de_mnt_MSG11="tio ne kaŭzos ian malkongruon dum aliro al datumoj de via legilo"
+creacion_de_mnt_MSG12="kvankam, se Linux-cdgrab estas malinstalita, vi povas sekure forigi"
+creacion_de_mnt_MSG13="Ĉi tiu dosiero servas nur por informaj celoj; vi povas libere forigi ĝin post legado."
+
+# creditos
+
+creditos_MSG1="Distribuita sub la permesilo GPL v2"
+creditos_MSG2="Pliaj informoj ĉe www.gnu.org"
+creditos_MSG3="Pascual Martínez Cruz, kreinto kaj prizorganto"
+creditos_MSG4="Raportoj pri eraroj: pascual89@hotmail.com"
+creditos_MSG5="Programa retejo: www.github.com/Pascual-lingr/linux-cdgrab"
+
+# creditosno
+
+creditosno_MSG3="XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+creditosno_MSG4="XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+creditosno_MSG5="XXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+
+## No editar variable, No edit variable.
+
+creditosno_MSGVSRC="Bazita sur LINUX-CDGRAB 1.0 CopyRight: Pascual Martínez Cruz"
+
+# cargar_parche
+
+cargar_parche_MSG1="Ŝargado"
+
+# lcdgrab_sintaxis
+
+lcdgrab_sintaxis_MSG1="SINTAKSO"
+lcdgrab_sintaxis_MSG2="Montri ĉi tiun helpon"
+lcdgrab_sintaxis_MSG3="Montri la version de Linux-cdgrab"
+lcdgrab_sintaxis_MSG4="specifi la IDE kanalon aŭ la bruligilon"
+lcdgrab_sintaxis_MSG5="aŭ"
+lcdgrab_sintaxis_MSG6="specifi la brulig rapidecon"
+lcdgrab_sintaxis_MSG7="specifi la legilon por CD-ROM/DVD-ROM/BD-ROM"
+lcdgrab_sintaxis_MSG8="specifi la ATAPI-IDE kanalon de la bruligilo"
+lcdgrab_sintaxis_MSG9="La opcioj -G, -V, -L kaj -CA implicas unu la alian."
+lcdgrab_sintaxis_MSG9B="La opcioj -iut, -ium, -iug kaj -iuk estas sendependaj unu de la alia,"
+lcdgrab_sintaxis_MSG9C="komplementaj al -G, -V, -L kaj -CA, kaj sendependaj de -h kaj -v"
+lcdgrab_sintaxis_MSG10="La opcioj -h kaj -v estas sendependaj unu de la alia kaj de la ceteraj."
+lcdgrab_sintaxis_MSG11="Ekzemploj:"
+lcdgrab_sintaxis_MSG12="aparato"
+lcdgrab_sintaxis_MSG13="numero"
+lcdgrab_sintaxis_MSG14="teksta interfaco"
+lcdgrab_sintaxis_MSG15="ncurses interfaco"
+lcdgrab_sintaxis_MSG16="grafika interfaco GTK"
+lcdgrab_sintaxis_MSG17="grafika interfaco Qt"
+
+# depura_lcdgrab
+
+main_lcdgrabopdep_MSG1="Entajpu la vojon al la skripto:"
+main_lcdgrabopdep_MSG2="Nevalida vojo"
+
+# depura_parche
+
+main_lcdgrabopdeppatch_MSG1="Instalitaj flikaĵoj:"
+main_lcdgrabopdeppatch_MSG2="Entajpu la vojon al la flikaĵo:"
+main_lcdgrabopdeppatch_MSG3="Ne trovita"
+
+# menu principal dialog
+main_lcdgrabop9uidia="Ŝargi kroman flikaĵon"
+
+# menu principal texto
+
+main_lcdgrabop1_text="CD registraĵo\t\t\t\t="
+main_lcdgrabop2_text="DVD registrado\t\t\t\t="
+main_lcdgrabop3_text="BD registrado\t\t\t\t="
+main_lcdgrabop4_text="Operacioj de disk unuo\t\t\t="
+main_lcdgrabop5_text="Kreado de bildoj\t\t\t\t="
+main_lcdgrabop6_text="Aŭdiokonverto\t\t\t\t="
+main_lcdgrabop6b_text="Video konvertado\t\t\t\t="
+main_lcdgrabop7_text="Munti aŭ malmunti CD/DVD/Blu diskon\t="
+main_lcdgrabop8_text="Munti aŭ malmunti bildon\t\t\t="
+main_lcdgrabop9_text="Ŝargi kroman flikaĵon\t\t\t="
+main_lcdgrabop10_text="Regcentro\t\t\t\t="
+main_lcdgrabop0_text="Eliru\t\t\t\t\t="
+main_lcdgrabet1_text="ALIAJ OPCIOJ ##\t\t="
+main_lcdgrabopEe_text="Elĵetu la diskon el la disko legilo"
+main_lcdgrabopTD_text="Montru la dosierujon"
+tabs="\t\t="
+main_lcdgrabopG_text="Dosieradministrilo\t\t\t="
+main_lcdgrabopH_text="Helpo\t\t\t\t="
+main_lcdgrabopA_text="Pri\t\t\t\t\t="
+
+# menu principal
+
+main_lcdgrabop1="CD registraĵo"
+main_lcdgrabop2="DVD registrado"
+main_lcdgrabop3="BD registrado"
+main_lcdgrabop4="Operacioj de disk unuo"
+main_lcdgrabop5="Kreado de bildoj"
+main_lcdgrabop6="Aŭdiokonverto"
+main_lcdgrabop6b="Video konvertado"
+main_lcdgrabop7="Munti aŭ malmunti CD/DVD/Blu diskon"
+main_lcdgrabop8="Munti aŭ malmunti bildon"
+main_lcdgrabop9="Ŝargi kroman flikaĵon"
+main_lcdgrabop10="Regcentro"
+main_lcdgrabop0="Eliru"
+main_lcdgrabet1="ALIAJ OPCIOJ ##"
+main_lcdgrabopEe="Elĵetu la diskon el la disko legilo"
+main_lcdgrabopTD="Montru la dosierujon"
+main_lcdgrabopG="Dosieradministrilo"
+main_lcdgrabopH="Helpo"
+main_lcdgrabopA="Pri"
+main_lcdgrabopPRINCIPAL="Entajpu opcion:"
+MSG1_MAIN="Elekto de H montras la uzadon de opcioj"
+main_lcdgrabopA_MSG1="Funkcianta per:"
+

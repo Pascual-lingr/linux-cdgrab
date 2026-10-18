@@ -1,0 +1,19 @@
+Esperanto.
+Experimental.
+
+Traducción al esperanto para linux-cdgrab
+Implementado en Windows 11 con Notepad.
+Por estudio de diferentes formatos entre editores de texto ASCII.
+Contiene errores de significado en contexto o traducción propia.
+Generado con Google Translate.
+
+Esperanto translation for linux-cdgrab
+Created on Windows 11 using Notepad.
+Based on a comparison of different formats across ASCII text editors.
+Contains errors regarding contextual meaning or the translation itself.
+Generated using Google Translate.
+
+Esperanto lingvo por linux-cdgrab.
+Eksperimenta, generita per Google Translate.
+Pascual Martínez Cruz; pascual@hotmail.com
+

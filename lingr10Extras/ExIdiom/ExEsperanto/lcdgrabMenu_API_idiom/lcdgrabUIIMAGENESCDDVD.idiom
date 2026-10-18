@@ -1,0 +1,48 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API/lcdgrabUIIMAGENESCDDVD.idiom
+# Mensajes para el intefaz de creación de imágenes
+# Traducción experimental al esperanto, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# MenuImagen
+
+MenuImagen_MSG1="KREO KAJ ADMINISTRADO DE DISK-BILDOJ"
+MenuImagen_MSG2="---------------- KREO DE BILDOJ ----------------"
+MenuImagen_MSG3="Krei ISO-9660 bildon"
+MenuImagen_MSG4="Krei bildon kun denaska Linuksa dosiersistemo"
+MenuImagen_MSG5="Krei .img bildon el iu ajn blok aparato"
+MenuImagen_MSG6="Krei .bin/.cue bildon el la nuna aparato"
+MenuImagen_MSG7="----------------- ALIAJ OPCIOJ -----------------"
+MenuImagen_MSG8="Generi .cue priskribdosieron el .bin bildo"
+MenuImagen_MSG9="Konverti .nrg bildon (Nero Burning ROM) al .iso"
+MenuImagen_MSG10="Kunpremi bildon per gzip, bzip2 aŭ xz"
+MenuImagen_MSG11="Malkunpremi zip, gz, bz2 aŭ xz bildon"
+MenuImagen_MSG11B="Kontroli MD5 kontrolsumon de ISO bildoj"
+MenuImagen_MSG12="Ŝanĝi ISO nivelon"
+MenuImagen_MSG0="Antaŭa menuo"
+MenuImagen_MSG13="Bildodosiero por kunpremi"
+MenuImagen_MSG14="KUNPREMI BILDODOSIERON"
+MenuImagen_MSG15="Enigu la vojon al la dosierujo, kie troviĝas la kunpremenda bildo:"
+MenuImagen_MSG16="Bildodosiero por malkunpremi"
+MenuImagen_MSG17="NUNA ISO NIVELO"
+MenuImagen_MSG18="ISO nivelo"
+MenuImagen_MSG19="Dosiernomoj konsistas el unuopa parto"
+MenuImagen_MSG20="kaj estas limigitaj al 8.3 signoj."
+MenuImagen_MSG21="Elektu ĉi tiun nivelon por MS-DOS"
+MenuImagen_MSG22="kongrueco."
+MenuImagen_MSG23="Senlimiga nivelo."
+MenuImagen_MSG24="Uzu ĉi tiun nivelon por kongrueco kun grandaj"
+MenuImagen_MSG25="dosieroj (>= 2 Gigabajtoj)."
+MenuImagen_MSG26="Ĉiuj ISO niveloj limigas dosiernomojn al majuskuloj, minuskuloj kaj"
+MenuImagen_MSG27="signoj kiel _ kaj .. Dosiernomoj estas limigitaj al 31 signoj,"
+MenuImagen_MSG28="dosierujaj vojoj al maksimume 8 niveloj, kaj la plena dosieruja"
+MenuImagen_MSG29="voj-ĉeno al 255 signoj."
+MenuImagen_MSG30="Elektu la novan ISO nivelon"
+MenuImagen_MSG31="ISO nivelo 4 estas nestandarda"
+MenuImagen_MSG32="Konsultu la man paĝon de mkisofs"
+MenuImagen_MSG33="Nevalida ISO nivelo"
+MenuImagen_MSG34="Defaŭlte uzata ISO nivelo 3"

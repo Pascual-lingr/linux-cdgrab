@@ -1,0 +1,158 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idiom/lcdgrabDVD-API.idiom
+# Mensajes en Esperanto para el API de grabación en DVD.
+# Traducción experimental, generado con Google Translate.
+# 
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+#########################################################
+#################### dvd+-rw-tools ######################
+#########################################################
+
+# buscar_grabadora
+
+buscar_grabadora_MSG1="Registrilo kiel"
+buscar_grabadora_MSG1B="Valida"
+buscar_grabadora_MSG2="Registrilo kiel"
+buscar_grabadora_MSG2B="Nevalida"
+buscar_grabadora_MSG3="dvd+rw-tools ne akceptas la registrilon kiel"
+buscar_grabadora_MSG4="Por bruligi DVD ojn per dvd+rw-tools, vi devas specifi vian bruligilon kiel blok aparaton"
+buscar_grabadora_MSG5="Ekzemplo"
+buscar_grabadora_MSG6="aŭ"
+buscar_grabadora_MSG7="Montrado de ekzistantaj sistemaj aparatoj en /dev"
+buscar_grabadora_MSG8="Enigu la blok aparaton respondan al via DVD bruligilo"
+buscar_grabadora_MSG9="Neniu tipo de bruligilo aŭ opcio specifita."
+buscar_grabadora_MSG10="APARATO KONFIGURITA POR LA BRULIGILO"
+buscar_grabadora_MSG11="La registrilo estas eksportita al la ŝel medio kiel"
+
+# buscar_grabadoralb
+
+buscar_grabadoralb_MSG1="Valoro eble valida nur por cdrecord"
+buscar_grabadoralb_MSG2="La nuna agordo por la registrilo estas"
+buscar_grabadoralb_MSG3="Kontrolu, ke tiu agordo kongruas kun la valoro atribuita de cdrskin"
+buscar_grabadoralb_MSG4="Skanado de la haveno IDE/SCSI per cdrskin..."
+buscar_grabadoralb_MSG5="Indiku la novan valoron uzendan kun cdrskin:"
+
+# datos_dvd
+
+datos_dvd_MSG1="Enigu nomon por la DVD:"
+datos_dvd_MSG2="Registras DVD on . . ."
+datos_dvd_MSG3="Uzante"
+datos_dvd_MSG4="Plenumado"
+datos_dvd_MSG5=" !! DVD sukcese surbendigita !! "
+datos_dvd_MSG6="mkisofs aŭ genisoimage ne trovita; bonvolu instali cdrtools aŭ cdrkit"
+
+# grabimg-dvd
+
+grabimg_dvd_MSG1="Registras bildon . . ."
+grabimg_dvd_MSG2="Plenumado"
+grabimg_dvd_MSG3="DVD bildo sukcese surbendigita!"
+
+# copia_bin_dvd
+
+copia_bin_dvd_MSG1="Bruligado de bildo al DVD . . ."
+copia_bin_dvd_MSG2="Plenumado"
+copia_bin_dvd_MSG3="	Forigo de bilddosiero"
+copia_bin_dvd_MSG4="Registrado finita!"
+
+# formatear_dvd
+
+formatear_dvd_MSG1="Formati"
+formatear_dvd_MSG2="Devigi novan formatadon por"
+formatear_dvd_MSG3="Reloki la finblokon (lead-out) de"
+formatear_dvd_MSG4="Formati DVD-RW por inkrementa sinsekva reĝimo"
+formatear_dvd_MSG5="Formati DVD-RW por limigita reskriba reĝimo"
+formatear_dvd_MSG6="Plenigi DVD per nuloj"
+formatear_dvd_MSG7="Montri informojn pri DVD"
+formatear_dvd_MSG8="Antaŭa menuo"
+formatear_dvd_MSG9="Ĉi tiu opcio estas uzata por formati la DVD on unuafoje."
+formatear_dvd_MSG10="Se la DVD jam estas formatita, tio ne forigos la datumojn."
+formatear_dvd_MSG11="La datumoj estos reskribitaj dum nova registrado."
+formatear_dvd_MSG12="Por forigi la enhavon de la DVD, uzu:"
+formatear_dvd_MSG13="Plenigi DVD per nuloj"
+formatear_dvd_MSG14="Ĉi tiu opcio forigas la formatadon kaj la datumojn de la DVD."
+formatear_dvd_MSG15="plenumante"
+formatear_dvd_MSG16="DVD+RW/DVD-RW SUKCESE FORMATITA!"
+formatear_dvd_MSG17="ERARO DUM FORMATADO DE DVD"
+formatear_dvd_MSG18="Devigante formatadon de disko DVD+RW..."
+formatear_dvd_MSG19="DVD+RW SUKCESE FORMATITA!"
+formatear_dvd_MSG20="ERARO DUM FORMATADO DE DVD+RW"
+formatear_dvd_MSG21="Ĉi tiu opcio ne influas datumojn konservitajn sur la DVD+RW"
+formatear_dvd_MSG22="Forigo de la elira bloko de DVD+RW..."
+formatear_dvd_MSG23="Formatado de DVD-RW disko por sinsekva skribado..."
+formatear_dvd_MSG24="DVD-RW SUKCESE FORMATITA!"
+formatear_dvd_MSG25="ERARO DUM FORMATADO DE DVD-RW"
+formatear_dvd_MSG26="Formatado de DVD-RW disko por limigita reskribado..."
+formatear_dvd_MSG27="FORVIŜADO DE RESKRIBEBLA DVD"
+
+# null_dvd
+
+null_dvd_MSG1="Skribado al disko el /dev/zero . . ."
+null_dvd_MSG2="Plenumado"
+null_dvd_MSG3="Procezo finita"
+null_dvd_MSG4="Neatendita eraro"
+
+# dvd_video
+
+dvd_video_MSG1="Vojo, kie troviĝas la dosierujoj VIDEO_TS kaj AUDIO_TS:"
+dvd_video_MSG2="Indiku la vojon, kie troviĝas la dosierujoj VIDEO_TS kaj AUDIO_TS:"
+
+dvd_video_MSG3="Plenumado"
+dvd_video_MSG4="--- DVD-Video sukcese registrita ---"
+
+#########################################################
+################## Cdrecord-ProDVD ######################
+#########################################################
+
+# dvd_copia_bin
+
+dvd_copia_bin_MSG1="Plenumado"
+dvd_copia_bin_MSG2="	FORIGO DE LA BILD DOSIERO"
+dvd_copia_bin_MSG3="ERARO OKAZIS DUM LA SURSKRIBADO"
+
+# dvd_datos
+
+dvd_datos_MSG1="Dosieroj kaj dosierujoj por krei la .iso bildon"
+dvd_datos_MSG2="DVD ETIKEDO"
+dvd_datos_MSG3="Enigu nomon por la DVD:"
+dvd_datos_MSG4="Lanĉado de dosier administrilo:"
+dvd_datos_MSG5="	KREADO DE LA BILDO . . ."
+dvd_datos_MSG6="Plenumado"
+dvd_datos_MSG7="ISO-9660-BILDO KREITA ĈE"
+dvd_datos_MSG8="		BRULIGO DE DVD"
+dvd_datos_MSG13="FORIGO DE LA BILDO..."
+
+# dvd_borra
+
+dvd_borra_MSG1="Plenumado"
+dvd_borra_MSG2="Optika disko sukcese formatita"
+dvd_borra_MSG3="Eraro dum formatado de optika disko"
+
+# dvd_discoinfo
+
+dvd_discoinfo_MSG1="Plenumado"
+
+#########################################################
+################## libburnia project ####################
+#########################################################
+
+# formatearCDDVDBD
+
+formatearCDDVDBD_MSG1="Plenumado"
+formatearCDDVDBD_MSG2="Optika disko sukcese formatita"
+formatearCDDVDBD_MSG3="Eraro dum formatado de optika disko"
+
+# formatearDVDRW_incremental_secuencial
+
+formatearDVDRW_incremental_secuencial_MSG1="DVD-RW sukcese formatita!!"
+formatearDVDRW_incremental_secuencial_MSG2="Eraro dum formatado de DVD-RW al inkrementa sekvenca reĝimo"
+
+# cdrskinisocddvd
+
+cdrskinisocddvd_MSG1="Indiku la vojon al la ISO-9660-bildo por bruligi:"
+cdrskinisocddvd_MSG2="ISO BILDO SUKCESE BRULIGITA!!"
+cdrskinisocddvd_MSG3="ERARO DUM BRULIGO DE BILDO"
+

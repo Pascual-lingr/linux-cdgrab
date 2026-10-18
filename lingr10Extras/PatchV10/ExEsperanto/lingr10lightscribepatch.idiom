@@ -1,0 +1,31 @@
+# Idioma Esperanto para etiquetado LightScribe en LINUX-CDGRAB 1.0
+# Traducción experimental, generado con Google Translate
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo la misma licencia que Linux-cdgrab 1.0 (GPL v2)
+
+# presskey
+
+presskey_MSG1="Pulse INTRO para continuar..."
+
+# cabecera_lightscribe
+
+cabecera_lightscribe_MSG1="==========================================="
+cabecera_lightscribe_MSG2="Subteno de LightScribe por LINUX-CDGRAB 1.0"
+cabecera_lightscribe_MSG3="==========================================="
+
+# imprimir_disco_lightscribe
+
+imprimir_disco_lightscribe_MSG1="Entajpu la vojon al la bildo, kiun vi volas presi sur la diskon:"
+imprimir_disco_lightscribe_MSG2="La bildformato devas esti .bmp"
+imprimir_disco_lightscribe_MSG3="plenumante"
+imprimir_disco_lightscribe_MSG4="Etikedo presita sur la diskon"
+imprimir_disco_lightscribe_MSG5="Eraro dum presado de la etikedo sur la diskon"
+
+############################ LightScribe CD/DVD ##############################
+
+lingr10lightscribepatch_MSG1="La teknologio LightScribe disponeblas nur ĉe certaj disko unuoj."
+lingr10lightscribepatch_MSG2="Vi devus kontroli, ĉu via disko registrilo subtenas ĝin."
+lingr10lightscribepatch_MSG3="Krome, nur CD oj aŭ DVD oj kongruaj kun LightScribe povas ricevi etikedon."
+lingr10lightscribepatch_MSG4="Presi diskon per LightScribe"
+lingr10lightscribepatch_MSG5="Antaŭa menuo"
+lingr10lightscribepatch_MSG6="Nevalida opcio"

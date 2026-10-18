@@ -24,13 +24,12 @@ Complementos implementados:
    Turco, Húngaro, Bieloruso, Eslovaco, Azerbaiyano, Estonio,
    Finés, Kazajo, Mongol, Tayiko, Tibetano, Croata, Bosnio,
    Letón, Esloveno, Rumano, Serbio,Albanés, Tamazight Tifinagh,
-   Búlgaro y Cingalés desde los archivos de Español.
+   Búlgaro Cingalés y Esperanto desde los archivos de Español.
    Traducción experimental al Español desde idioma Inglés.
    Por soporte al desarrollo. 
    (usado Google Translate, usado Chat GPT).
    
 -> Parche para formatear memorias flash y archivos vacíos en F2FS.
--> Parche para leer diferentes checksums de archivos .iso
 -> Parche para convertir imágenes .nrg en .iso
 -> Parche para formatear dispositivos y archivos vacíos en ReiserFS.
 -> Actualización del parche LightScribe.

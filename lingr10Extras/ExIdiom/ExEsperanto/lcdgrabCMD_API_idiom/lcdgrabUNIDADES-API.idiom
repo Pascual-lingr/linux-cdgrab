@@ -1,0 +1,69 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabCMD_API_idiom/lcdgrabUNIDADES-API.idiom
+# Mensajes en Esperanto para las acciones sobre dispositivos de bloque.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de linux-cdgrab 1.0
+#########################################################
+
+################## DISPOSITIVOS DE BLOQUE ###################
+
+# volcar_imagen
+
+volcar_imagen_MSG1="Vojo al la bildo .img aŭ .ext2 skribenda sur diskon."
+volcar_imagen_MSG2="---------------------------GRAVA------------------------------" 
+volcar_imagen_MSG3="+ Ĉi tiu opcio ne funkcias kun optikaj diskoj."
+volcar_imagen_MSG4="+ Uzu kun poŝmemoriloj, disketoj, diskoparticioj, ktp."
+volcar_imagen_MSG5="+ Noto pri malmolaj diskoj:"
+volcar_imagen_MSG6="+ La bildo estas skribata per dd ekde la komenco"
+volcar_imagen_MSG7="  de la specifita disko; specifi apartan sektor numeron"
+volcar_imagen_MSG8="  por komenci la skrib procezon ne estas permesate."
+volcar_imagen_MSG9="+ Uzu singarde. Uzu je via propra risko."
+volcar_imagen_MSG10="+ Diskoparticioj povas iĝi neuzeblaj."
+volcar_imagen_MSG11="+ Ne rekomendata por uzo ĉe sistemoj kun pluraj particioj."
+volcar_imagen_MSG12="  La restaŭro povas igi la partici tabelon kaj"
+volcar_imagen_MSG13="  la particiojn mem neuzeblaj."
+volcar_imagen_MSG14="-------------------------------------------------------------"
+volcar_imagen_MSG15="PREMU LA KLAVON C POR DAŬRIGI; (alie la procezo estos nuligita)"
+volcar_imagen_MSG16="Indiku la vojon al la bilddosiero skribenda sur diskon: "
+volcar_imagen_MSG17="Eligo de la komando mount:"
+volcar_imagen_MSG18="Indiku la blok aparaton, sur kiu la bildo estas skribenda:"
+volcar_imagen_MSG19="SKRIBADO DE BILDO"
+volcar_imagen_MSG20="AL APARATO"
+volcar_imagen_MSG21="plenumado"
+volcar_imagen_MSG22="PROCEZO DE BILDO-SKRIBADO FINITA"
+
+# volcar_iso
+
+volcar_iso_MSG1="Specifu la blokaparaton, sur kiu la ISO imago estas skribota:"
+volcar_iso_MSG2="AVERTO"
+volcar_iso_MSG2B="------"
+volcar_iso_MSG3="Indiku la blok aparaton, sur kiu skribi."
+volcar_iso_MSG4="Ekzemploj: /dev/sdb, /dev/sdc"
+volcar_iso_MSG5="Ne indiku subdiskon apartenantan al ĉi tiu aparato"
+volcar_iso_MSG6="Ekzemploj: /dev/sdb1, /dev/sdc2"
+volcar_iso_MSG7="Indiku la skribotan bildon (iso-9660 aŭ img):"
+volcar_iso_MSG9="Procezo finita"
+volcar_iso_MSG10="Eraro dum la procezo de ISO skribado"
+volcar_iso_MSG11="Indiku blok grandecon por skribi la bildon"
+volcar_iso_MSG12="Elektu opcion laŭ la skribota operaciumo:"
+volcar_iso_MSG13="Ekŝargebla ISO-9660 aŭ IMG bildo por skribi sur la aparaton:"
+volcar_iso_MSG14="Eliri"
+volcar_iso_MSG15="ISO-9660 AŬ IMG-BILDA DOSIERO"
+volcar_ISO_MSG16="ELEKTU LA OPERACIUMON POR SKRIBI SUR LA DISK APARATON"
+
+# Formateador_linuxfs
+
+Formateador_linuxfs_MSG1="Elektu la dosiersistemon per kiu"
+Formateador_linuxfs_MSG2="la aparato estos formatita:"
+Formateador_linuxfs_MSG3="Indiku la blok aparaton por formati: "
+Formateador_linuxfs_MSG5="PROCEZO FINITA"
+Formateador_linuxfs_MSG6="DISK FORMATILO"
+Formateador_linuxfs_MSG7="Agordu etikedon de la volumeno"
+Formateador_linuxfs_MSG10="Indiku la nomon de la volumena etikedo"
+Formateador_linuxfs_MSG11="Nova volumena etikedo"
+Formateador_linuxfs_MSG12="Indiku la blok grandecon"
+Formateador_linuxfs_MSG13="Nova blok grandeco"
+Formateador_linuxfs_MSG14="Antaŭa menuo"

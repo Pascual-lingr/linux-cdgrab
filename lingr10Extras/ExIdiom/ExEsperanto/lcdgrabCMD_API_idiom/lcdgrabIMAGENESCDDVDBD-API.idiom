@@ -1,0 +1,231 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idiom/lcdgrabIMAGENESCDDVDBD-API.idiom
+# Mensajes en Esperanto para el API de creación y tratamiento
+# de imágenes de CD, DVD y BD.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# imagen_linux_fs
+
+imagen_linux_fs_MSG1="DOSIERSISTEMO DE LA BILDDOSIERO"
+imagen_linux_fs_MSG2="Elektu la dosiersistemon: "
+imagen_linux_fs_MSG3="Krei bildon por CD-R/RW (702 MB)"
+imagen_linux_fs_MSG4="Krei bildon por DVD+RW (4 GB)"
+imagen_linux_fs_MSG5="Krei bildon por DVD+RW/DL (8 GB)"
+imagen_linux_fs_MSG5B="Krei bildon por BD-R/RE (25 GB)"
+imagen_linux_fs_MSG5C="Krei bilddosieron kun propra grandeco"
+imagen_linux_fs_MSG6="Kreado de malplena dosiero kun kapacito de 702 MB"
+imagen_linux_fs_MSG7="Kreado de malplena dosiero kun kapacito de 4 GB"
+imagen_linux_fs_MSG8="Kreado de malplena dosiero kun kapacito de 8 GB"
+imagen_linux_fs_MSG8B="Kreado de malplena dosiero kun kapacito de 25 GB"
+imagen_linux_fs_MSG8C="Kreado de malplena dosiero kun propra grandeco"
+imagen_linux_fs_MSG9="ERARO: GRANDECO DE LA BILDO NEKONATA. ĈESIGO..."
+imagen_linux_fs_MSG10="Plenumado"
+imagen_linux_fs_MSG11="La programo tuj formatigos la malplenan dosieron."
+imagen_linux_fs_MSG12="La sistemo sciigos vin, ke la antaŭe kreita dosiero ne estas blok aparato, kaj demandos, ĉu vi volas formatigi ĝin"
+imagen_linux_fs_MSG13="Respondu jese"
+imagen_linux_fs_MSG13="SUKCESE FORMATIGITA"
+imagen_linux_fs_MSG14="	Enmetado de la bildo . . ."
+imagen_linux_fs_MSG15="ERARO DUM FORMATADO DE LA MALPLENA DOSIERO"
+imagen_linux_fs_MSG16="La programo muntis la formatitan dosieron ĉe"
+imagen_linux_fs_MSG17="Linux-cdgrab lanĉos la dosieradministrilon por ke vi povu labori kun la bildo muntita ĉe"
+imagen_linux_fs_MSG18="Post kiam la dosieroj estas kopiitaj, malmuntu la formatitan dosieron"
+imagen_linux_fs_MSG19="La Linuksa bildo troviĝas en ĉi tiu dosierujo"
+imagen_linux_fs_MSG19B="ERARO DUM MUNTADO DE LA BILD DOSIERO"
+imagen_linux_fs_MSG20="Dosieroj inkluzivendaj en la bildon. Muntitaj ĉe /mnt/lcdgrab"
+imagen_linux_fs_MSG21="Lanĉado de la dosieradministrilo..."
+imagen_linux_fs_MSG22="AVERTO:"
+imagen_linux_fs_MSG23="-------"
+imagen_linux_fs_MSG24="La bildo"
+imagen_linux_fs_MSG25="estas ankoraŭ muntita"
+imagen_linux_fs_MSG26="ERARO DUM KREO DE MALPLENA DOSIERO PER dd"
+imagen_linux_fs_MSG27="Kontrolu, ĉu estas libera spaco sur la subdisko muntita ĉe /"
+imagen_linux_fs_MSG34="DOSIERSISTEMO POR FORMATI LA DOSIERON"
+imagen_linux_fs_MSG35="GENERADO DE MALPLENA DOSIERO KUN PERSONIGITA GRANDECO"
+imagen_linux_fs_MSG36="Indiku la blokgrandecon por la nova malplena dosiero (nur nombra valoro):"
+imagen_linux_fs_MSG37="Ekzemplaj valoroj por blokgrandeco: 1024, 2048 (nur ext2), aŭ 4096 (ĉiuj formatoj)"
+imagen_linux_fs_MSG38="Indiku la grandecon de la generota malplena dosiero (nur nombra valoro):"
+imagen_linux_fs_MSG39="Spacunuoj por generi la malplenan dosieron:"
+imagen_linux_fs_MSG40="Indiku la uzotan spacunuon: "
+imagen_linux_fs_MSG41="ERARO DUM INDIKO DE GRANDEC UNUO"
+imagen_linux_fs_MSG42="Valoro de blokgrandeco:"
+imagen_linux_fs_MSG43="Kvanto da spaco por la malplena dosiero:"
+imagen_linux_fs_MSG44="Kalkulita valoro en bajtoj:"
+imagen_linux_fs_MSG45="Kalkulita valoro por la kalkulo (count):"
+
+# comprobar_lectura_md5
+
+comprobar_lectura_md5_MSG1="Ebligi MD5 legadon dum generado de .iso bildoj"
+comprobar_lectura_md5_MSG2="Malŝalti MD5 legadon dum generado de .iso bildoj"
+comprobar_lectura_md5_MSG3="Antaŭa menuo"
+comprobar_lectura_md5_MSG4="Nuna agordo:"
+comprobar_lectura_md5_MSG5="Ebligita"
+comprobar_lectura_md5_MSG6="Malŝaltita"
+comprobar_lectura_md5_MSG7="MD5 kontrolsumo-legado ebligita"
+comprobar_lectura_md5_MSG8="MD5 kontrolsumo-legado malŝaltita"
+
+# leer_md5sum
+
+leer_md5sum_MSG1="Ne eblis legi la nomon de la ISO bildo"
+leer_md5sum_MSG2="Legado de la MD5 kontrolsumo de"
+leer_md5sum_MSG3="Montrado de la MD5 kontrolsumo de la bildo"
+
+# extraer_isoCD_dd
+
+extraer_isoCD_dd_MSG1="Kreado de CD imago"
+extraer_isoCD_dd_MSG2="Imago kreita ĉe"
+extraer_isoCD_dd_MSG3="Ne trovita"
+
+# extraer_isoDVD_dd
+
+extraer_isoDVD_dd_MSG1="Kreado de DVD imago"
+extraer_isoDVD_dd_MSG2="plenumado"
+extraer_isoDVD_dd_MSG3="Imago kreita ĉe"
+extraer_isoDVD_dd_MSG4="Ne trovita"
+
+# extraer_iso_readcd
+
+extraer_iso_readcd_MSG1="plenumante"
+extraer_iso_readcd_MSG2="Bildo sukcese kreita"
+extraer_iso_readcd_MSG3="Bildo kreita ĉe"
+extraer_iso_readcd_MSG4="Ĉesigante la bruligan procezon..."
+
+# extraer_iso_mkisofs
+
+extraer_iso_mkisofs_MSG1="CD muntita"
+extraer_iso_mkisofs_MSG2="Kreado de bildo... "
+extraer_iso_mkisofs_MSG3="Kongrueco kun Macintosh aktivigita"
+extraer_iso_mkisofs_MSG4="Uzante"
+extraer_iso_mkisofs_MSG5="ekzekutante"
+extraer_iso_mkisofs_MSG6="Bildo kreita en dosierujo"
+extraer_iso_mkisofs_MSG7="Reprovo de la procezo sen subteno por Macintosh"
+extraer_iso_mkisofs_MSG8="Bildo kreita en dosierujo"
+extraer_iso_mkisofs_MSG9="mkisofs redonis nekonatajn erarojn dum la kreado"
+extraer_iso_mkisofs_MSG10="el"
+extraer_iso_mkisofs_MSG11="Kontrolo de datuma integreco de"
+extraer_iso_mkisofs_MSG12="Muntado"
+extraer_iso_mkisofs_MSG12B="ĉe"
+extraer_iso_mkisofs_MSG13="genisoimage redonis nekonatajn erarojn dum la kreado"
+extraer_iso_mkisofs_MSG13B="el"
+extraer_iso_mkisofs_MSG14="Nek mkisofs nek genisoimage trovitaj. Bonvolu instali cdrtools aŭ cdrkit."
+extraer_iso_mkisofs_MSG15="Ne eblis munti"
+extraer_iso_mkisofs_MSG16="Bildo sukcese kreita ĉe"
+
+# m_comp_img
+
+m_comp_img_MSG1="Bildo sukcese generita en"
+m_comp_img_MSG2="Ĉu vi volas kunpremi la bilddosieron?"
+m_comp_img_MSG3="(s/y) por kunpremi; la procezo estas nuligita per iu ajn alia opcio."
+
+# generar_iso_directorio
+
+generar_iso_directorio_MSG1="Lanĉo de dosieradministranto..."
+generar_iso_directorio_MSG2="Enigu nomon por la CD/DVD/BD"
+generar_iso_directorio_MSG3="KREANTE BILDON..."
+generar_iso_directorio_MSG4="Macintosh kongrueco ebligita"
+generar_iso_directorio_MSG5="Uzado"
+generar_iso_directorio_MSG6="ekzekutante"
+generar_iso_directorio_MSG7=" BILDO KREITA EN ADRESARO "
+generar_iso_directorio_MSG8="PROCESO DE KREO DE BILDOJ FIAS"
+generar_iso_directorio_MSG9="KREADO DE BILDO SEN MACINTOSH KONKUNEBLECO"
+generar_iso_directorio_MSG10="mkisofs aŭ genisoimage ne trovitaj. Bonvolu instali cdrtools aŭ cdrkit."
+
+# generar_bdv_udf_directorio
+
+generar_bdv_udf_directorio_MSG1="Entajpu nomon por la estonta DVD/BD"
+generar_bdv_udf_directorio_MSG2="Indiku la dosierujon por generi la videobildon:"
+
+# generar_iso_directorio_libburnia
+
+generar_iso_directorio_libburnia_MSG1="Specigu la disko etikedon:"
+generar_iso_directorio_libburnia_MSG2="Specigu la dosierujon por generi la ISO-9660 bildon:"
+generar_iso_directorio_libburnia_MSG3="ISO-9660 bildo sukcese kreita!!"
+generar_iso_directorio_libburnia_MSG4="Eraro generante ISO-9660 bildon kun xorriso"
+
+# imagenISO
+
+imagenISO_MSG1="Dosieroj kaj dosierujoj inkluzivendaj en la .iso bildon"
+imagenISO_MSG2="ELEKTU OPCION"
+imagenISO_MSG2B="-------------"
+imagenISO_MSG3="Generi ISO-9660 bildon el CD (uzas dd)"
+imagenISO_MSG4="Generi ISO-9660 bildon el DVD (uzas dd)"
+imagenISO_MSG5="Generi ISO-9660 bildon el KD (uzas readcd)"
+imagenISO_MSG6="Generi ISO-9660 bildon el CD aŭ DVD disko (uzas mkisofs)"
+imagenISO_MSG7="Krei ISO-9660 bildon el datumoj de malmola disko (uzas mkisofs)"
+imagenISO_MSG8="Antaŭa menuo"
+imagenISO_MSG9="KREADO DE BILDO"
+imagenISO_MSG10="Krei ISO-9660 bildon el datumoj de malmola disko (uzas xorriso)"
+imagenISO_MSG11="Krei ISO/UDF bildon el CD/DVD/BD (uzas mkisofs)"
+imagenISO_MSG12="Krei ISO/UDF bildon el datumoj de malmola disko (uzas mkisofs)"
+imagenISO_MSG13="MENUO POR FORMATADO AL ISO-9660"
+imagenISO_MSG13B="================================================="
+imagenISO_MSG14="Krei UDF/ISO bildon el datumoj de malmola disko (uzas mkisofs)"
+imagenISO_MSG15="Krei UDF/ISO bildon kun subteno por DVD-Video (uzas mkisofs)"
+
+# imagen_img
+
+imagen_img_MSG3="Aparatoj registritaj en /etc/fstab kaj /etc/mtab"
+imagen_img_MSG4="Eligo de la komando 'mount':"
+imagen_img_MSG5="Entajpu la nomon de la aparato: "
+imagen_img_MSG6="Kreado de .img bildo de la blokaparato"
+imagen_img_MSG7="plenumado"
+imagen_img_MSG8="APARAT BILDO KREITA ĈE"
+
+# monta_img
+
+monta_img_MSG1="Muntenda ISO aŭ ext2 bildo."
+monta_img_MSG2="Entajpu la vojon al la dosierujo, kie troviĝas la muntenda bildo:"
+monta_img_MSG3="CD BILDO MUNTAITA:"
+monta_img_MSG4="ERARO DUM MUNTO DE LA BILD-DOSIERO"
+monta_img_MSG5="NE TROVITA"
+monta_img_MSG6="MUNTPUNKTO NE EKZISTAS"
+monta_img_MSG7="NEATENDITA ERARO"
+
+# desmonta_img
+
+desmonta_img_MSG1="ISO aŭ ext2 bildo por malmunti."
+desmonta_img_MSG2="BILDO MALMUNTITA"
+desmonta_img_MSG3="Neniu muntita bildo trovita ĉe"
+desmonta_img_MSG4="eligitaĵo de 'mount':"
+desmonta_img_MSG5="Vi povas rekte indiki la absolutan vojon al la bildo."
+desmonta_img_MSG6="Ekzemple, /tmp/lcdgrabimg.iso, aŭ la munt dosierujon de la bildo, kiel /mnt/lcdgrab"
+desmonta_img_MSG7="Se ĝi ne estas indikita, vi povas trovi ĝin per la dosier administrilo"
+desmonta_img_MSG8="Lanĉado de dosier administrilo"
+desmonta_img_MSG9="Indiku la vojon al la bildo."
+desmonta_img_MSG10="BILDO MALMUNTITA"
+desmonta_img_MSG11="ERARO DUM MALMUNTADO DE LA BILDO"
+
+# nrg_a_iso
+
+nrg_a_iso_MSG1=".nrg bildo konvertenda al .iso"
+nrg_a_iso_MSG2="Entajpu la vojon al la konvertenda .nrg bildo (Nero Burning ROM)"
+nrg_a_iso_MSG3="Konvertado de bildo..."
+nrg_a_iso_MSG4="La vojo al la fonta .nrg bildo"
+nrg_a_iso_MSG5="ne ekzistas aŭ montras al dosierujo"
+nrg_a_iso_MSG6="Nevalida vojo."
+nrg_a_iso_MSG7="jam estas ISO-9660 bildo; ĝi ne estos konvertita."
+nrg_a_iso_MSG8="Kopiado kun alia dosier etendaĵo..."
+nrg_a_iso_MSG9="KOPIADO FINITA"
+nrg_a_iso_MSG10="ekzekutado"
+nrg_a_iso_MSG11="Bildo sukcese konvertita"
+nrg_a_iso_MSG12="ERARO DUM KREO DE .iso BILDO"
+
+# GenerarArchivocue
+
+GenerarArchivocue_MSG1="Generi .cue priskribdosieron el .bin bildo"
+GenerarArchivocue_MSG2="Nuna aktiva dosierujo"
+GenerarArchivocue_MSG3="Entajpu nur la vojon al la dosierujo, kie"
+GenerarArchivocue_MSG4="troviĝas la bildodosiero:"
+GenerarArchivocue_MSG5="Entajpu la nomon de la .bin bildo, por kiu"
+GenerarArchivocue_MSG6="oni generos la respondan .cue dosieron"
+GenerarArchivocue_MSG7=".cue PRISKRIBDOSIERO SUKCESE GENERITA"
+GenerarArchivocue_MSG8="ERARO DUM GENERADO DE .cue PRISKRIBDOSIERO"
+
+# ImagenbincueCDDVD
+
+ImagenbincueCDDVD_MSG1="plenumante"
+ImagenbincueCDDVD_MSG2="Diska bildo .BIN/.CUE sukcese generita"

@@ -1,0 +1,141 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idiom/lcdgrabAUDIO-API.idiom
+# Mensajes en Esperanto para el API de audio.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# mp3awav
+
+mp3awav_MSG0B="Konvertendaj MP3 dosieroj"
+mp3awav_MSG0="Entajpu la vojon al la .mp3 dosieroj: "
+mp3awav_MSG1="Konvertado"
+mp3awav_MSG1B=" al formato .wav"
+mp3awav_MSG2="plenumado"
+mp3awav_MSG3="Specimenfrekvenco agordita al 44100 Hz"
+mp3awav_MSG4="Eraro dum agordo de specimenfrekvenco"
+mp3awav_MSG5="Konvertado malsukcesis"
+mp3awav_MSG6="Dosierujo ne trovita"
+mp3awav_MSG7="Aŭdiokonvertado finita"
+mp3awav_MSG8="Normaligado de aŭdiodosiero"
+mp3awav_MSG9="Dosiero"
+mp3awav_MSG10="Normaligita"
+mp3awav_MSG11="Eraro de normaligado"
+
+# oggawav
+
+oggawav_MSG0="Konvertendaj OGG dosieroj"
+oggawav_MSG1="Entajpu la vojon al la .ogg dosieroj: "
+oggawav_MSG2="Konvertado"
+oggawav_MSG2B="al formato .wav"
+oggawav_MSG3="plenumado"
+oggawav_MSG4="Specimenfrekvenco agordita al 44100 Hz"
+oggawav_MSG5="Eraro dum agordo de specimenfrekvenco"
+oggawav_MSG6="Konvertado malsukcesis"
+oggawav_MSG7="Dosierujo ne trovita"
+oggawav_MSG8="Aŭdiokonvertado finita"
+oggawav_MSG9="Normaligado de aŭdiodosiero"
+oggawav_MSG10="Dosiero"
+oggawav_MSG11="Normaligita"
+oggawav_MSG12="Eraro dum normaligado"
+
+# cdawav
+
+cdawav_MSG1="Ekstraktado de aŭdio CD..."
+cdawav_MSG2="Plenumado:"
+cdawav_MSG3="Aŭdio trakoj sukcese ekstraktitaj!!"
+cdawav_MSG4="Enhavo de la dosierujo por aŭdio dosieroj"
+cdawav_MSG5="Eraro dum ekstraktado de aŭdio trakoj"
+
+# cddawav
+
+cddawav_MSG1="Entajpu la nombron da eltiro indaj trakoj:"
+cddawav_MSG2="Premu Ctrl + C por nuligi la eltiro procezon de trako"
+cddawav_MSG3="Plenumante:"
+cddawav_MSG4="Sukcese eltirita"
+cddawav_MSG5="Eltiro eraro"
+
+# wavamp3
+
+wavamp3_MSG0="Konvertendaj WAV dosieroj"
+wavamp3_MSG1="Entajpu la vojon al la .wav dosieroj: "
+wavamp3_MSG1B="Konvertado"
+wavamp3_MSG2="al formato"
+wavamp3_MSG3="Plenumado:"
+wavamp3_MSG4="dum konvertado"
+wavamp3_MSG5="al formato .MP3"
+wavamp3_MSG6="Eraro dum konvertado"
+wavamp3_MSG7="Aŭdiokonvertado finita"
+wavamp3_MSG8="Aŭdio dosierujo ne trovita"
+
+# cdamp3
+
+cdamp3_MSG1="Ekstraktado de aŭdio CD..."
+cdamp3_MSG2="Plenumado:"
+cdamp3_MSG3="Aŭdio trakoj sukcese ekstraktitaj!!"
+cdamp3_MSG4="Eraro dum ekstraktado de aŭdio trakoj"
+cdamp3_MSG5="Voko de funkcio:"
+
+# wavaogg
+
+wavaogg_MSG1="Entajpu la vojon al la .wav dosieroj: "
+wavaogg_MSG2="Konvertado"
+wavaogg_MSG3="al formato .ogg"
+wavaogg_MSG4="Plenumado:"
+wavaogg_MSG5="Eraro dum konvertado"
+wavaogg_MSG6="al formato .ogg"
+
+# cdaogg
+
+cdaogg_MSG1="Ekstraktado de aŭdio CD..."
+cdaogg_MSG2="Plenumado:"
+cdaogg_MSG3="Aŭdio trakoj sukcese ekstraktitaj!!"
+cdaogg_MSG4="Eraro dum ekstraktado de aŭdio trakoj"
+cdaogg_MSG5="Voko de funkcio:"
+
+# corta_wav
+
+corta_wav_MSG0="Nombro da sekundoj:"
+corta_wav_MSG1="Indiku la vojon al la konvertenda sondosiero:"
+corta_wav_MSG2="Indiku la tempon en sekundoj, kiam"
+corta_wav_MSG3="komenciĝos la tranĉo de la dosiero."
+corta_wav_MSG4="-NOTO-"
+corta_wav_MSG5="Por indiki la komencon de la sono, enigu 0"
+corta_wav_MSG6="Komenca tempo en sekundoj por la konvertado:"
+corta_wav_MSG7="Indiku la tempon en sekundoj, kiam"
+corta_wav_MSG8="finiĝos la tranĉo de la dosiero."
+corta_wav_MSG9="Fina tempo en sekundoj por la konvertado:"
+corta_wav_MSG10="Plenumado"
+corta_wav_MSG11="Tranĉita sondosiero"
+corta_wav_MSG12="Eraro dum tranĉado de dosiero"
+corta_wav_MSG13="Tranĉenda sondosiero:"
+
+# flacawav
+
+flacawav_MSG0="FLAC/WAV Aŭdio"
+flacawav_MSG1="Indiku la vojon al la dosieroj .flac:"
+flacawav_MSG2="Konvertado"
+flacawav_MSG3=" al formato .wav"
+flacawav_MSG4="Specimenfrekvenco agordita al 44100 Hz"
+flacawav_MSG5="Eraro dum traktado de specimenfrekvenco"
+flacawav_MSG6="Normaligado de aŭdiosiero"
+flacawav_MSG7="Dosiero"
+flacawav_MSG8="Normaligita"
+flacawav_MSG9="Eraro de normaligado"
+flacawav_MSG10="Konvertado malsukcesis"
+flacawav_MSG11="Dosierujo ne trovita"
+flacawav_MSG12="Aŭdiokonvertado finita"
+
+# wavaflac
+
+wavaflac_MSG0="Konvertendaj WAV dosieroj"
+wavaflac_MSG1="Entajpu la vojon al la .wav dosieroj: "
+wavaflac_MSG2="Konvertado"
+wavaflac_MSG3="al formato .flac"
+wavaflac_MSG4="konvertita al formato flac"
+wavaflac_MSG5="Eraro dum konvertado"
+wavaflac_MSG6="al formato .flac"
+wavaflac_MSG7="Dosierujo por FLAC dosieroj ne trovita"

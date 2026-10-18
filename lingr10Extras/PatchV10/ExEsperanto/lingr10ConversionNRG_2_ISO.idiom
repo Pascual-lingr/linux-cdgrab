@@ -1,0 +1,35 @@
+# Idioma Español para el soporte de imágenes .nrg en LINUX-CDGRAB 1.0
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo la misma licencia que Linux-cdgrab 1.0 (GPL v2)
+
+# presskey
+
+presskey_MSG1="Premu ENTER por daŭrigi..."
+
+# cabecera_NRG
+
+cabeceraNRG_MSG1="==============================================="
+cabeceraNRG_MSG2="Konvertado de .NRG al .ISO per LINUX-CDGRAB 1.0"
+
+# convertir_imagen_nrg
+
+convertir_imagen_nrg_MSG1="Entajpu la vojon al la .nrg-bildo, kiun vi volas konverti"
+convertir_imagen_nrg_MSG1B="Entajpu la vojon al la .iso-bildo, kiun vi volas krei"
+convertir_imagen_nrg_MSG2="plenumante"
+convertir_imagen_nrg_MSG3="Konverto de .nrg bildo al .iso bildo sukcese finiĝis"
+convertir_imagen_nrg_MSG4="Eraro dum konvertado de .nrg bildo"
+
+# creditospatchnrgaiso
+
+creditospatchnrgaiso_MSG1="Subteno por bildkonvertado en linux-cdgrab"
+creditospatchnrgaiso_MSG2="Konvertado de .nrg bildoj al .iso uzante nrg2iso"
+creditospatchnrgaiso_MSG3="Distribuita sub la GPL v2 licenco"
+creditospatchnrgaiso_MSG4="Pascual Martínez Cruz --> pascual89@hotmail.com"
+creditospatchnrgaiso_MSG5="Komanda versio:"
+
+############################ Conversion nrg a iso ##############################
+
+lingr10ConversionNRG_2_ISO_MSG1="Konverti .nrg bildon al .iso"
+lingr10ConversionNRG_2_ISO_MSG2="Pri"
+lingr10ConversionNRG_2_ISO_MSG3="Antaŭa menuo"
+lingr10ConversionNRG_2_ISO_MSG4="Nevalida opcio"

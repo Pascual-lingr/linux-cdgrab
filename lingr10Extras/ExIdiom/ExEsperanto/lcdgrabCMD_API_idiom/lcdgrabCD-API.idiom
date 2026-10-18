@@ -1,0 +1,184 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idion/lcdgrabCD-API.idiom
+# Mensajes en Esperanto para el API de grabación en CD.
+# Traducción experimental, generado con Google Translate.
+# 
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de linux-cdgrab 1.0
+#########################################################
+
+# copia_bin
+
+copia_bin_MSG1="ekzekutanta"
+copia_bin_MSG2="--------------Reprovante la registran procezon---------------"
+copia_bin_MSG3="	Forigo de bilddosiero"
+copia_bin_MSG4="Eraro okazis dum la registrado"
+copia_bin_MSG5="Dosiero de diska .iso bildo ne trovita. Oni ĉesigas la registradon..."
+
+# datos_al_vuelo
+
+datos_al_vuelo_MSG1="ekzekutanta"
+datos_al_vuelo_MSG2="La provo de registrado malsukcesis; oni reprovas sen subteno por trans kapacita registrado"
+datos_al_vuelo_MSG3="Kontrolu, ke la fonta disko aŭ aparato"
+datos_al_vuelo_MSG4="estas en bona stato"
+datos_al_vuelo_MSG5="Ricevado de la numero de la elira bloko el la fonta disko"
+datos_al_vuelo_MSG6="KOPIADO DE DISKO..."
+
+# clonar_cd
+
+clonar_cd_MSG1="ekzekutanta"
+clonar_cd_MSG2="CD sukcese kopiita"
+clonar_cd_MSG3="Eraro okazis dum kopiado de la CD"
+
+# datos
+
+datos_MSG1="Dosieroj kaj dosierujoj por krei la .iso bildon"
+datos_MSG2="Etikedo de CD/DVD/BD"
+datos_MSG3="Enigu nomon por la CD/DVD/BD:"
+datos_MSG4="Lanĉado de dosieradministrilo:"
+datos_MSG5="	KREADO DE LA BILDO . . ."
+datos_MSG6="ekzekutanta"
+datos_MSG7="ISO-9660-bildo kreita je"
+datos_MSG8="		Registrado de CD/DVD/BD"
+datos_MSG9="Kreado de bilddosiero malsukcesis"
+datos_MSG10="Reprovo de kreado sen subteno por HFS (Macintosh)"
+datos_MSG11="Forigo de bildo . . ."
+datos_MSG12="Kreado de nova bildo . . ."
+datos_MSG13="Ne eblis sukcese registri"
+datos_MSG14="------------Reprovo de la registrad procezo-----------"
+datos_MSG15="Forigo de bildo..."
+datos_MSG16="Registrado de datum CD/DVD/BD (ISO-9660)..."
+datos_MSG17="Ne trovita."
+datos_MSG18="Ĉesigo de disk registrado..."
+
+# datoslb
+
+datoslb_MSG1="Eraro: Bilddosiero ne trovita. Ĉesigo..."
+datoslb_MSG2="Procezo de surdiskigo sukcesis"
+datoslb_MSG3="Eraro en la procezo de surdiskigo"
+
+# borra
+
+borra_MSG0="Antaŭa menuo"
+borra_MSG1="Elektu la reĝimon por viŝi la CD-RW on"
+borra_MSG2="--------------------------------------"
+borra_MSG3="Rapida forviŝo (uzas cdrecord)"
+borra_MSG4="Plena forviŝo (uzas cdrecord)"
+borra_MSG5="Forviŝo necesa (uzas cdrskin)"
+borra_MSG6="ekzekutanta"
+borra_MSG7="Formatado aŭ forviŝado okazas laŭ la stato de la disko"
+borra_MSG8="CD-RW sukcese forviŝita!!"
+borra_MSG9="Eraro dum forviŝado de CD-RW"
+borra_MSG10="Deviga forviŝado de CD-RW"
+
+# err_borra_cdrw
+
+err_borra_cdrw_MSG1="ERARO DUM PROVO FORVIŜI LA CD-RW ON"
+err_borra_cdrw_MSG2="CD-RW NE UZEBLA"
+err_borra_cdrw_MSG3="NE EBLAS FORVIŜI TIUN CD-RW ON"
+err_borra_cdrw_MSG4="KONTROLU, ĈU LA CD-RW NE ESTAS FIZIKE DIFEKTITA"
+
+# cerrar_cd
+
+cerrar_cd_MSG1="ekzekutanta"
+cerrar_cd_MSG2="CD sukcese fermita"
+cerrar_cd_MSG3="Eraro dum fermo de CD"
+cerrar_cd_MSG4="Fermado de trako sur datuma CD..."
+
+# grabimg
+
+grabimg_MSG1=".iso aŭ .ext2 imago por bruligi al KD/DVD"
+grabimg_MSG2="Lanĉado de la dosieradministrilo."
+grabimg_MSG3="Entajpu la plenan vojon al la CD/DVD imago, kiun vi volas bruligi:"
+grabimg_MSG4="ekzekutanta"
+grabimg_MSG5="-----------REPROVAS LA BRULIGAN PROCEZON-----------"
+grabimg_MSG6="!! BRULIGO FINITA !!"
+grabimg_MSG7=".EXT2 BITBILDO SUKCESE BRULIGITA"
+
+# grabimglb
+
+grabimglb_MSG1="Entajpu la plenan vojon al la CD/DVD-bildo, kiun vi volas bruligi:"
+grabimglb_MSG2="Bruligado de bildo al disko..."
+grabimglb_MSG3="ISO-9660 bildo sukcese bruligita"
+grabimglb_MSG4="Eraro dum bruligado de ISO-9660 bildo"
+grabimglb_MSG5="Eraro: Bilddosiero ne trovita. Ĉesigo..."
+
+# grabimg_cue
+
+grabimg_cue_MSG1="Dosieroj .bin kaj .cue por bruligi la bildon"
+grabimg_cue_MSG2="Por bruligi la bildon bin/cue, ambaŭ dosieroj devas"
+grabimg_cue_MSG3="esti en la aktiva dosierujo."
+grabimg_cue_MSG4="Nuna aktiva dosierujo"
+grabimg_cue_MSG5="Entajpu la nomon de la dosiero *.cue, kiu referencas la bilddosieron *.bin"
+grabimg_cue_MSG6="Dosiero .cue: "
+grabimg_cue_MSG7="ekzekutanta"
+grabimg_cue_MSG8="¡¡ REGISTRADO FINITA !!"
+
+# graba un CD multisesion
+
+cd_multi_MSG1="Registri plursedan CD on el .iso bildo"
+cd_multi_MSG2="Registri la unuan sedon sur la CD on el .iso bildo"
+cd_multi_MSG3="Registri plursedan CD on el diskaj dosieroj"
+cd_multi_MSG4="Registri postajn sedojn sur la CD on el dosieroj de la malmola disko"
+cd_multi_MSG5="Ĉi tiu opcio postulas plursedan CD on kun jam registrita sedo."
+cd_multi_MSG6="Antaŭa menuo"
+cd_multi_MSG7=".iso bildo registrenda sur plursedan CD on"
+cd_multi_MSG8="Indiku la vojon al la .iso bildo"
+cd_multi_MSG9="ekzekutanta"
+cd_multi_MSG10="Plur sesia CD sukcese surbendigita!!"
+cd_multi_MSG11="Dosierujoj inkludendaj en la bildon."
+cd_multi_MSG12="Indiku sube la inkludendajn dosierujojn"
+cd_multi_MSG13="Entajpu nomon por la CD etikedo:"
+cd_multi_MSG14="Kreado de bildo..."
+cd_multi_MSG15="Sukcese kreita"
+cd_multi_MSG16="Eraro dum kreado de bildo. Ĉesigo de la surbendiga procezo..."
+cd_multi_MSG17="Surbendigado de CD bildo..."
+cd_multi_MSG18="Menuo por plur sesia CD"
+
+# copia_cd_audio
+
+copia_cd_audio_MSG1="Ekstraktado de aŭdio CD..."
+copia_cd_audio_MSG2="plenumado"
+copia_cd_audio_MSG3="Aŭdio trakoj sukcese ekstraktitaj!!"
+copia_cd_audio_MSG4="Eraro dum ekstraktado de aŭdio trakoj"
+copia_cd_audio_MSG5="Registrado de aŭdio CD..."
+copia_cd_audio_MSG6="Aŭdio CD sukcese kopiita!!"
+
+# wav_a_cd
+
+wav_a_cd_MSG1=".wav dosieroj por surbendigi al KD"
+wav_a_cd_MSG2="Linux-cdgrab ne kontrolos la grandecon de la dosierujo"
+wav_a_cd_MSG3="Certigu, ke ĝi ne superas 650 MB, se"
+wav_a_cd_MSG4="oni uzas 80-minutan CD on."
+wav_a_cd_MSG5="Entajpu la dosierujan vojon por la .wav dosieroj"
+wav_a_cd_MSG6="plenumante"
+wav_a_cd_MSG7="¡ PROCEZO FINITA !"
+
+# cdmixto
+
+cdmixto_MSG1="Projekto por krei miksreĝiman CD on (Datum imago .iso + Aŭdiososieroj .wav)"
+cdmixto_MSG2="Linux-cdgrab ne kontrolos la grandecon de la dosierujo"
+cdmixto_MSG3="kiu enhavas la aŭdiososierojn."
+cdmixto_MSG4="Ĝi ankaŭ ne kontrolos la grandecon de la .iso imago bruligota"
+cdmixto_MSG5="poste."
+cdmixto_MSG6="Certigu, ke la grandeco de la enhavo, kiun vi intencas"
+cdmixto_MSG7="bruligi sur vian novan CD on, estas taŭga."
+cdmixto_MSG8="Indiku la vojon al la aŭdiososieroj:"
+cdmixto_MSG9="Indiku la vojon al la ISO imago:"
+cdmixto_MSG10="############################################"
+cdmixto_MSG11="Registrado de miksreĝima CD: datumoj + aŭdio"
+cdmixto_MSG12="ekzekutanta"
+cdmixto_MSG13="¡¡----Mikstreĝima CD sukcese kreita-----!!"
+cdmixto_MSG14="------Eraro dum registrado de miksreĝima CD--------"
+
+# discoinfo
+
+discoinfo_MSG1="ekzekutanta"
+
+# cdrecord_scan
+
+cdrecord_scan_MSG0="Haveno IDE/SCSI skanita"
+cdrecord_scan_MSG1="Eraro dum skanado de haveno IDE/SCSI"
+cdrecord_scan_MSG2="cdrecord ne trovita"
+

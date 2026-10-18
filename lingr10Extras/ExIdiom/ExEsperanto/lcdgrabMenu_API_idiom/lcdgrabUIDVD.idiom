@@ -1,0 +1,70 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIDVD.idiom
+# Menú de Interfaz para la grabación de DVD.
+# Traducción experimental al esperanto, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# SeleccionaIUDVD
+
+SeleccionaIUDVD_MSG1="Elektu la uzant interfacon uzendan:"
+SeleccionaIUDVD_MSG2="Uzu la interfacon por dvd+rw-tools"
+SeleccionaIUDVD_MSG3="Uzu la interfacon por Cdrecord-ProDVD"
+SeleccionaIUDVD_MSG4="Uzu la interfacon por libburnia"
+SeleccionaIUDVD_MSG5="Antaŭa menuo"
+
+############# dvd+-rw-tools ################
+
+# menugrabar_dvd
+
+menugrabar_dvd_MSG1="DVD BRULIGO"
+menugrabar_dvd_MSG2="------------------ DVD - DATOJ ------------------"
+menugrabar_dvd_MSG3="Kopii datum DVD on de tipo ISO-9660"
+menugrabar_dvd_MSG4="Krei preparan DVD bildon sur la malmola disko"
+menugrabar_dvd_MSG5="Bruligi novan datum DVD on de tipo ISO-9660"
+menugrabar_dvd_MSG8="Bruligi datum bildon de tipo ISO-9660 sur DVD on"
+menugrabar_dvd_MSG10="----------------- DVD - VIDEO ------------------"
+menugrabar_dvd_MSG11="Bruligi novan DVD-Videon"
+menugrabar_dvd_MSG12="----------------- ALIAJ OPCIOJ -----------------"
+menugrabar_dvd_MSG13="Formatigi DVD+RW/DVD-RW"
+menugrabar_dvd_MSG14="Montri informojn pri la DVD disko"
+menugrabar_dvd_MSG0="Antaŭa menuo"
+menugrabar_dvd_MSGPRINCIPAL="Elektu opcion"
+menugrabar_dvd_MSG15="Dosieroj kaj dosierujoj inkluzivendaj en la DVD"
+menugrabar_dvd_MSG16="Lanĉado de dosier-administrilo..."
+menugrabar_dvd_MSG17=".iso-bildo bruligenda sur DVD"
+menugrabar_dvd_MSG18="Entajpu la vojon al la dosierujo, kie troviĝas la bruligenda .iso bildo"
+menugrabar_dvd_MSG19="Postulas version de cdrecord kun DVD subteno."
+menugrabar_dvd_MSG20="La bruligo de la .ext2 bildo sur DVD estos plenumita per cdrecord."
+menugrabar_dvd_MSG21="La versio de cdrecord en via sistemo devas"
+menugrabar_dvd_MSG22="subteni la bruligadon de DVD oj."
+
+############# Cdrecord-ProDVD ################
+
+# menugrabar_DVD
+
+menugrabar_DVD_MSG1="DVD registrado"
+menugrabar_DVD_MSG2="----------------- DVD - Datumoj ------------------"
+menugrabar_DVD_MSG3="Kopii datum DVD on"
+menugrabar_DVD_MSG4="Registri novan datum DVD on"
+menugrabar_DVD_MSG5="Registri .iso aŭ .ext2 bildon sur DVD on"
+menugrabar_DVD_MSG6="Formatigi DVD+RW/DVD-RW"
+menugrabar_DVD_MSG7="Montri informojn pri la disko"
+menugrabar_DVD_MSG0="Antaŭa menuo"
+menugrabar_DVD_MSGPRINCIPAL="Elektu opcion"
+menugrabar_DVD_MSG8="Krei DVD bildon sur la durdisko"
+
+# menugrabar_DVD_libburnia
+
+menugrabar_DVD_libburnia_MSG1="Registri ISO-9660 bildon sur DVD"
+menugrabar_DVD_libburnia_MSG2="Registri datumojn de malmola disko sur DVD"
+menugrabar_DVD_libburnia_MSG3="Formatigi DVD on"
+menugrabar_DVD_libburnia_MSG4="Formatigi DVD-RW on por sinsekva inkrementa skribado"
+menugrabar_DVD_libburnia_MSG6="Montri informojn pri la disko unuo"
+menugrabar_DVD_libburnia_MSG8="Listigi disko unuojn instalitajn en la sistemo"
+menugrabar_DVD_libburnia_MSG0="Eliri"
+menugrabar_DVD_libburnia_MSG7="Elektu opcion"
+

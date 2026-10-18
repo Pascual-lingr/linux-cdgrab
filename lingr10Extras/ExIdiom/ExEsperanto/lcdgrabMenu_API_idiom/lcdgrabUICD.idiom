@@ -1,0 +1,73 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabMenu_API_idiom/lcdgrabUICD.idiom
+# Mensajes de Interfaz para la grabación en CD.
+# Traducción experimental al Esperanto, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# clonar
+
+clonar_MSG1="Elektu opcion"
+clonar_MSG2="-------- Diskokopioj kun antaŭa bildigo --------"
+clonar_MSG3="Kopii datum CD on"
+clonar_MSG4="Unue krei CD bildon sur la malmola disko"
+clonar_MSG5="-------------- Rekta diskokopiado --------------"
+clonar_MSG6="Kopii datum CD on rekte"
+clonar_MSG7="Kloni datum CD on rekte"
+clonar_MSG7B="Kopii aŭdio CD on rekte"
+clonar_MSG8="Opcioj por rekta kopiado postulas du optikajn disko legilojn"
+clonar_MSG9="instalitajn en via sistemo, ĉar datumoj estas surbendigataj dum ili estas"
+clonar_MSG10="legataj rekte el la fonta disko. Se via sistemo havas nur"
+clonar_MSG11="unu disko legilon, vi ne povos uzi rektan kopiadon."
+clonar_MSG12B="Kopii datum CDon"
+clonar_MSG0="Antaŭa menuo"
+
+# mgrabacd
+
+mgrabacd_MSG1="Datuma CD el malmola disko"
+mgrabacd_MSG2="Registri novan datuman CD on (uzas cdrtools)"
+mgrabacd_MSG3="Registri novan datuman CD on (uzas libburnia)"
+mgrabacd_MSG4="Antaŭa menuo"
+mgrabacd_MSG5="Elektu opcion"
+
+# mgrabaimg
+
+mgrabaimg_MSG1="Registri datum bildon"
+mgrabaimg_MSG2="Registri ISO aŭ ext2 bildon sur CD-R/RW (uzas cdrtools)"
+mgrabaimg_MSG3="Registri ISO bildon sur CD-R/RW (uzas libburnia)"
+mgrabaimg_MSG4="Antaŭa menuo"
+mgrabaimg_MSG5="Elektu opcion"
+
+# mgrabararchivosaudio
+
+mgrabararchivosaudio_MSG1="Registri aŭdan CD on el dosieroj .wav"
+mgrabararchivosaudio_MSG2="Registri aŭdan CD on el dosieroj .mp3"
+mgrabararchivosaudio_MSG3="Registri aŭdan CD on el dosieroj .ogg"
+mgrabararchivosaudio_MSG0="Antaŭa menuo"
+mgrabararchivosaudio_MSG0B="Elektu opcion"
+mgrabararchivosaudio_MSG4="Registri aŭdan CD on el dosieroj .flac"
+mgrabararchivosaudio_MSG5="REGISTRI AŬDAN CD ON EL DOSIEROJ"
+
+# menugrabar_cd
+
+menugrabar_cd_MSG1="CD SURSKRIBADO"
+menugrabar_cd_MSG2="------------------- CD - DATOJ -------------------"
+menugrabar_cd_MSG3="Kopii daten CD on"
+menugrabar_cd_MSG4="Surskribi novan daten CD on"
+menugrabar_cd_MSG5="Surskribi novan plursesian daten CD on"
+menugrabar_cd_MSG6="Surskribi bildon .iso aŭ .ext2 sur CD on"
+menugrabar_cd_MSG7="Surskribi bildon .bin/.cue sur CD on"
+menugrabar_cd_MSG8="-------------------- CD - AŬDIO ------------------"
+menugrabar_cd_MSG9="Kopii aŭdio CD on"
+menugrabar_cd_MSG13="------------------ ALIAJ OPCIOJ ------------------"
+menugrabar_cd_MSG14="Surskribi CD on de miksita reĝimo (Datenoj + Aŭdio)"
+menugrabar_cd_MSG15="Viŝi CD-RW on"
+menugrabar_cd_MSG16="Fermi malfermitan CD on"
+menugrabar_cd_MSG17="Montri informojn pri la disko en la legilo"
+menugrabar_cd_MSG18="Surskribi aŭdio CD on el diskaj dosieroj"
+menugrabar_cd_MSG0="Antaŭa menuo"
+menugrabar_cd_MSGPRINCIPAL="Elektu opcion"
+

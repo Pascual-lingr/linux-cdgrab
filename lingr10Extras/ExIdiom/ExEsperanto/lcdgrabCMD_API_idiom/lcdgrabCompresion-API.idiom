@@ -1,0 +1,53 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabCMD_API_idiom/lcdgrabCompresion-API.idiom
+# Mensajes en Esperanto para el API de compresión/descompresión
+# sobre archivos.
+# Traducción experimental, generado con Google Translate.
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# empaquetar
+
+empaquetar_MSG1="Entajpu la vojon al la dosiero aŭ dosierujo:"
+empaquetar_MSG2="------- Opcioj -------"
+empaquetar_MSG3="Generu .tar.gz dosieron"
+empaquetar_MSG4="Generu .tar.bz2 dosieron"
+empaquetar_MSG5="Enigu opcion: "
+empaquetar_MSG6="Ekzekutante"
+empaquetar_MSG7="Nevalida opcio"
+
+# desempaquetar
+
+desempaquetar_MSG1="Enigu la dosiervojon:"
+desempaquetar_MSG2="NE TROVITA NEKUMPRESORO POR"
+desempaquetar_MSG3="OR"
+desempaquetar_MSG4="NE EKZISTAS"
+desempaquetar_MSG5="Ekzekutante"
+desempaquetar_MSG6="malpakado"
+desempaquetar_MSG7="Eraro provante malpakigi"
+
+# comprime
+
+comprime_MSG1="Kunpremas bildon"
+comprime_MSG2="Kunpremi per bzip2"
+comprime_MSG3="Kunpremi per gzip"
+comprime_MSG4="Kunpremi per xz"
+comprime_MSG5="Antaŭa menuo"
+comprime_MSG6="Plenumas"
+comprime_MSG7="Kunpremo de bilddosiero finita"
+comprime_MSG8="Eraro dum kunpremado per"
+comprime_MSG9="Nevalida kunpremilo"
+
+# descomprime
+
+descomprime_MSG1="Entajpu la dosiervojon:"
+descomprime_MSG2="-----------------------"
+descomprime_MSG3="NE TROVITA NEKUMPRESORO POR"
+descomprime_MSG4="OR"
+descomprime_MSG5="NE EKZISTAS"
+descomprime_MSG6="Ekzekutante"
+descomprime_MSG7="malkunpremita"
+descomprime_MSG8="Eraro provante malkunpremi"
+

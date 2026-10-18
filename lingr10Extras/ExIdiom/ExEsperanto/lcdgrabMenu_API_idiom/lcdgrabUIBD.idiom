@@ -1,0 +1,20 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIBD.idiom
+# Menú de Interfaz para la grabación de BD.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# menu_grabar_BD
+
+menu_grabar_BD_MSG0="Antaŭa menuo"
+menu_grabar_BD_MSG1="Registrado de Blu-ray disko"
+menu_grabar_BD_MSG2="Registri novan BD-R/BD-RE ISO on el datumoj de fiksdisko"
+menu_grabar_BD_MSG4="ISO/UDF imago por registri sur diskon."
+menu_grabar_BD_MSG7="Registri ISO-9660/UDF imagon sur BD-R/BD-RE"
+menu_grabar_BD_MSG8="------------------- BD - Datumoj -----------------"
+menu_grabar_BD_MSG9="Montri informojn pri la disko en la diskingo"
+menu_grabar_BD_MSG10="Plenumi necesan viŝadon de BD-RE"

@@ -1,0 +1,32 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIAUDIO.idiom
+# Mensajes en Esperanto para el menú de conversión de Audio.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# menu_conversion_audio
+
+menu_conversion_audio_MSG1="AŬDIA KONVERTO"
+menu_conversion_audio_MSG2="---------------- KONVERTO DE FORMATO --------------"
+menu_conversion_audio_MSG3="Konverti .mp3 al .wav"
+menu_conversion_audio_MSG4="Konverti .ogg al .wav"
+menu_conversion_audio_MSG5="Konverti .wav al .mp3"
+menu_conversion_audio_MSG6="Konverti .wav al .ogg"
+menu_conversion_audio_MSG6C="Konverti .wav al .flac"
+menu_conversion_audio_MSG6B="Konverti .flac al .wav"
+menu_conversion_audio_MSG7="------------- ELTIRADO DE AŬDIAJ TRAKOJ -----------"
+menu_conversion_audio_MSG8="Eltiri aŭdian CD on al .wav"
+menu_conversion_audio_MSG9="Eltiri aron da aŭdaj trakoj al .wav"
+menu_conversion_audio_MSG10="Eltiri aŭdian CD on al .mp3"
+menu_conversion_audio_MSG11="Eltiri aŭdian CD on al .ogg"
+menu_conversion_audio_MSG0="Antaŭa menuo"
+menu_conversion_audio_MSG12="Serĉi dosierojn .mp3"
+menu_conversion_audio_MSG13="Serĉi dosierojn .ogg"
+menu_conversion_audio_MSG14="Serĉi dosierojn .wav"
+menu_conversion_audio_MSG15="---------------- ALIAJ OPERACIOJ -----------------"
+menu_conversion_audio_MSG16="Tranĉi aŭdian dosieron .wav"
+menu_conversion_audio_MSG17="Eltiri aŭdian CD on al .flac"

@@ -1,0 +1,47 @@
+####################################################
+#				       		   #
+#		LINUX - CDGRAB 1.0		   #
+# Mensajes en Esperanto para la aplicación principal
+# Traducción experimental.                         #
+# Generado con Google Translate.                   #
+# Parte de Linux-cdgrab 1.0                        #
+# Pascual Martínez Cruz -> pascual89@hotmail.com   #
+#	 Distribuir bajo licencia GPL v2.	   #
+#						   #
+####################################################
+
+# creacion_de_Depot
+
+creacion_de_Depot_MSG1="Dosiero aŭtomate generita de LINUX-CDGRAB 1.0"
+creacion_de_Depot_MSG2="Ĉi tiu dosiero, kune kun la dosierujo"
+creacion_de_Depot_MSG3="estis aŭtomate generitaj"
+creacion_de_Depot_MSG4="de la aplikaĵo Linux-cdgrab, kiam ĝi detektis, ke al via Linukso-distribuaĵo mankas"
+creacion_de_Depot_MSG5="la dosierujo"
+creacion_de_Depot_MSG6="Linux-cdgrab uzas ĉi tiun dosierujon por skribi provizorajn dosierojn kaj aparatajn bildojn (iso, img, ktp.)"
+creacion_de_Depot_MSG8="Depot estas uzata de GoboLinux por stoki provizorajn dosierojn"
+creacion_de_Depot_MSG9="Ĉi tiu dosiero servas nur por informaj celoj; vi povas libere forigi ĝin post legado."
+
+# Comprueba el Sistema operativo.
+
+main_IDSISTEMA_MSG1="AVIZO:"
+main_IDSISTEMA_MSG2="Nesubtenata operaciumo."
+main_IDSISTEMA_MSG3="Se vi renkontas problemojn dum la funkciigo de la aplikaĵo, uzu GNU/Linux."
+
+# argumentos
+
+main_arg_MSG1="Ĝi ne estas valida argumento"
+
+# compatibilidad con cdrkit
+
+main_cdkit_test_MSG1="trovita"
+main_cdkit_test_MSG2="ligo al wodim kreita"
+main_cdkit_test_MSG3="ligo al genisoimage kreita"
+main_cdkit_test_MSG4="ligo al icedax kreita"
+
+# pgm principal
+
+pgm_principal_MSG1="Mortiga: Oni ne povas trovi ĝustan aranĝon de dosierujoj."
+pgm_principal_MSG2="Fremdulo"
+
+
+

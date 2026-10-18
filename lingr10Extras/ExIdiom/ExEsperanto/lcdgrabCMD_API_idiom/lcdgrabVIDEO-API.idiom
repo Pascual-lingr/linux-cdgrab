@@ -1,0 +1,55 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcdgrabCMD_API_idiom/lcdgrabVIDEO-API.idiom
+# Mensajes en Esperanto para el API de video.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# conv_video_BDVideo
+
+conv_video_BDVideo_MSG1="Videokonverto por kongrueco kun Blu-ray diskoj"
+conv_video_BDVideo_MSG2="Indiku la vojon al la konvertenda videodosiero:"
+conv_video_BDVideo_MSG3="Indiku la dosiernomon por la kreota nova video:"
+conv_video_BDVideo_MSG4="Videodosiero sukcese konvertita!!"
+conv_video_BDVideo_MSG5="Eraro dum konvertado de la videodosiero"
+
+# conv_VideoFich
+
+conv_VideoFich_MSG1="KONVERTO DE VIDEA DOSIERO"
+conv_VideoFich_MSG2="Indiku la videan dosieron konvertendan:"
+conv_VideoFich_MSG3="Indiku la videan dosieron generendan:"
+conv_VideoFich_MSG4="KONVERTO DE VIDEA DOSIERO FINITA"
+conv_VideoFich_MSG5="ERARO DUM KONVERTO DE VIDEA DOSIERO"
+
+# extrae_Audio_de_Video
+
+extrae_Audio_de_Video_MSG1="Indiku la videodosieron:"
+extrae_Audio_de_Video_MSG2="Indiku la generotan MP3 audiodosieron:"
+extrae_Audio_de_Video_MSG3="ELTIRO DE AUDIO SUKCESA"
+extrae_Audio_de_Video_MSG4="ERARO DUM ELTIRO DE AUDIO"
+
+# extrae_Fragmento_Video
+
+extrae_Fragmento_Video_MSG1="Indiku la videodosieron:"
+extrae_Fragmento_Video_MSG2="Indiku la eligan videodosieron:"
+extrae_Fragmento_Video_MSG3="Indiku la komenctempon (formato HH:MM:SS):"
+extrae_Fragmento_Video_MSG4="Indiku la fintempon (formato HH:MM:SS):"
+extrae_Fragmento_Video_MSG5="VIDEO SUKCESE TRANĈITA"
+extrae_Fragmento_Video_MSG6="ERARO DUM TRANĈO DE VIDEO"
+
+# mezcla_Audio_Video
+
+mezcla_Audio_Video_MSG1="Indiku la aŭd dosieron:"
+mezcla_Audio_Video_MSG2="Indiku la videodosieron:"
+mezcla_Audio_Video_MSG3="Indiku la generotan videodosieron:"
+mezcla_Audio_Video_MSG4="Nova videodosiero sukcese generita"
+mezcla_Audio_Video_MSG5="Eraro dum generado de videodosiero"
+
+# graba_escritorio
+
+graba_escritorio_MSG1="OPCIO NE DISPONIBLAS POR KONZOLA INTERFACO"
+graba_escritorio_MSG2="-- REGISTRADO DE LABORTABLA SESIO -- PREMU CTRL + C POR NULIGI KAJ HALTIGI LA REGISTRADON"
+graba_escritorio_MSG3="VIDEORegistrado FINIĜIS"

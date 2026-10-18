@@ -1,0 +1,52 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API/lcdgrabUIMontajeUnidades.idiom
+# Mensajes en Esperanto para el menu de montaje y desmontaje de dispositivos
+# Traducción experimental, generado con Google Translate
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# montar_dispositivos
+
+montar_dispositivos_MSG1="APARATOJ NUN MONTITAJ SUR LA SISTEMO"
+montar_dispositivos_MSG1B="MONTI/UNMONTI Aparatojn"
+montar_dispositivos_MSG2="LINUX-CDGRAB OPCIOJ"
+montar_dispositivos_MSG3="Elĵeti diskon el CD/DVD/BD legilo"
+montar_dispositivos_MSG4="Elĵeti diskon el CD/DVD/BD brulilo"
+montar_dispositivos_MSG5="Montu CD-ROM/DVD-ROM/BD-ROM legilon"
+montar_dispositivos_MSG6="Malmunti CD-ROM/DVD-ROM/BD-ROM"
+montar_dispositivos_MSG7="Mane munti aŭ malmunti aparaton"
+montar_dispositivos_MSG0="Antaŭa menuo"
+montar_dispositivos_MSG8="CD/DVD/BD muntita ĉe"
+montar_dispositivos_MSG9="Premu ENTER POR DAURI..."
+montar_dispositivos_MSG10="Eraro dum muntado de CD/DVD/BD ĉe"
+montar_dispositivos_MSG11="KD/DVD/BD malmuntita"
+montar_dispositivos_MSG12="Eraro dum malmuntado de CD/DVD/BD"
+montar_dispositivos_MSG13="Enigu la aparaton por munti/malmunti:"
+montar_dispositivos_MSG14="Enigu la muntpunkton:"
+montar_dispositivos_MSG15="ne estas bloka aparato"
+montar_dispositivos_MSG16="Montpunkto ne trovita"
+montar_dispositivos_MSG17="Defaŭlta munta punkto"
+montar_dispositivos_MSG18="Elekti opcio:"
+montar_dispositivos_MSG19="Monto"
+montar_dispositivos_MSG20="on"
+montar_dispositivos_MSG21="Malmunti"
+montar_dispositivos_MSG22="de"
+montar_dispositivos_MSG23="muntita sur:"
+montar_dispositivos_MSG24="MONTA ERARO"
+montar_dispositivos_MSG25="ON"
+montar_dispositivos_MSG26="malmuntita de"
+montar_dispositivos_MSG27="UNMONTO-ERARO"
+montar_dispositivos_MSG28="de"
+
+# Montar_Imagenes
+
+Montar_Imagenes_MSG1="Eligo de la komando 'mount'"
+Montar_Imagenes_MSG1B="Munti/Malmunti bilddosierojn"
+Montar_Imagenes_MSG2="Elektu opcion"
+Montar_Imagenes_MSG3="Munti bildon de CD/DVD/BD"
+Montar_Imagenes_MSG4="Malmunti bildon de CD/DVD/BD"
+Montar_Imagenes_MSG5="Antaŭa menuo"
+

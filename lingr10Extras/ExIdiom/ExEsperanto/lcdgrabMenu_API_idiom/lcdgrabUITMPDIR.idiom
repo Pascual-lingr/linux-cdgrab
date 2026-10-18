@@ -1,0 +1,33 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUITMPDIR.idiom
+# Mensajes en Esperanto para el menu de interfaz que gestiona los archivos de imagen
+# almacenados en el directorio /tmp del sistema.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# dir_tmp
+
+dir_tmp_MSG1="Dosieroj en /tmp"
+dir_tmp_MSG2="Forigi ĉiujn bildojn kaj kunpremitajn dosierojn"
+dir_tmp_MSG3="Lanĉi dosieradministrilon por aliaj operacioj"
+dir_tmp_MSG4="Munti aŭ malmunti bildon"
+dir_tmp_MSG5="Montri menuon por kreado de bildoj"
+dir_tmp_MSG6="Montri opciojn por bruligi bildojn"
+dir_tmp_MSG7="Antaŭa menuo"
+dir_tmp_MSG8="LISTO DE EKZISTANTAJ DOSIEROJ EN"
+dir_tmp_MSG9="ELEKTU OPCION:"
+dir_tmp_MSG10="BILDOJ KAJ DOSIEROJ FORIGITAJ"
+dir_tmp_MSG11="Munti bildon."
+dir_tmp_MSG12="Malmunti bildon."
+dir_tmp_MSG13="Bruligi bildon al KD"
+dir_tmp_MSG14="Bruligi bildon al DVD"
+dir_tmp_MSG14B="Bruligi bildon al BD"
+dir_tmp_MSG15="Elektu opcion laŭ la registra rimedo"
+dir_tmp_MSG16="AGORDA DOSIERO NE TROVITA"
+dir_tmp_MSG17="Ĉesigo de la bruliga procezo"
+dir_tmp_MSG18="Indiku la bruligendan .iso-dosieron"
+dir_tmp_MSG19="Entajpu la vojon al la bildo: "

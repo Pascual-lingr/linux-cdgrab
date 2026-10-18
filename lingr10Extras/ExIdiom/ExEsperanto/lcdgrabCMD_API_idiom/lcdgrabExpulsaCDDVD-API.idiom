@@ -1,0 +1,15 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabCMD_API_idiom/lcdgrabExpulsaCDDVD-API.idiom
+# Mensajes en Esperanto para lcdgrabCMD_API/lcdgrabExpulsaCDDVD-API.sh
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de linux-cdgrab 1.0
+#########################################################
+
+# expulsar_medio
+
+expulsar_medio_MSG1="Optika disko elĵetita"
+expulsar_medio_MSG2="Eraro dum provo elĵeti la diskon el la aparato"
+expulsar_medio_MSG3="Enigu la nomon mane :"

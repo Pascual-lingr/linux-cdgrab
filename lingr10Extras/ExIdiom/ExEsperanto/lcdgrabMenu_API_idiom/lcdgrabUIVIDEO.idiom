@@ -1,0 +1,23 @@
+#########################################################
+# lcdgrabAPI_idiom/ExEsperanto/lcgdrabMenu_API_idiom/lcdgrabUIVIDEO.idiom
+# Mensajes en Esperanto para el menú de conversión de Video.
+# Traducción experimental, generado con Google Translate.
+#
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+# Distribuir bajo GPL v2
+# Parte de Linux-cdgrab 1.0
+#########################################################
+
+# menu_conversion_video
+
+menu_conversion_video_MSG1="VIDEO KONVERTO"
+menu_conversion_video_MSG2="----------------- FORMAT-KONVERTO ----------------"
+menu_conversion_video_MSG3="Konverti videon al formato kongrua kun Blu-ray disko aŭ inteligenta televidilo"
+menu_conversion_video_MSG4="Konvertenda videodosiero:"
+menu_conversion_video_MSG0="Antaŭa menuo"
+menu_conversion_video_MSG6="Registri labortablan sesion"
+menu_conversion_video_MSG7="Konverti videodosieron al alia formato"
+menu_conversion_video_MSG8="------------------- ALIAJ OPCIOJ -----------------"
+menu_conversion_video_MSG9="Kunigi videodosieron kun aŭdodosiero"
+menu_conversion_video_MSG10="Eltiri MP3 aŭdon el videodosiero"
+menu_conversion_video_MSG11="Tranĉi videodosieron"
