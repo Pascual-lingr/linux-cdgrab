@@ -1,0 +1,14 @@
+# Idioma Armenio para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Շարունակելու համար սեղմեք ENTER..."
+lingr10Audio432Hz_MSG2="=========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 աուդիոյի փոխարկիչ 432 Hz հաճախականության"
+lingr10Audio432Hz_MSG4=".wav ֆայլերի պանակ՝ փոխարկման համար."
+lingr10Audio432Hz_MSG5="Աուդիո հաճախականության փոխարկում 432 Hz..."
+lingr10Audio432Hz_MSG6="Կատարվում է"
+lingr10Audio432Hz_MSG7="Աուդիոն փոխարկված է 432 Hz"
+lingr10Audio432Hz_MSG8="Սխալ 432 Hz փոխարկելիս"
+lingr10Audio432Hz_MSG9=".wav ֆայլերի պանակը հնարավոր չէ գտնել։"

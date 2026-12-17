@@ -1,0 +1,14 @@
+# Idioma Francés para el parche de conversionde audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Appuyez sur ENTRÉE pour continuer ..."
+lingr10Audio432Hz_MSG2="============================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 CONVERTISSEUR AUDIO À LA FRÉQUENCE DE 432 Hz"
+lingr10Audio432Hz_MSG4="Répertoire des fichiers .wav à convertir :"
+lingr10Audio432Hz_MSG5="Conversion de la fréquence audio à 432 Hz..."
+lingr10Audio432Hz_MSG6="Exécution"
+lingr10Audio432Hz_MSG7="Audio converti à 432 Hz"
+lingr10Audio432Hz_MSG8="Erreur lors de la conversion à 432 Hz"
+lingr10Audio432Hz_MSG9="Le répertoire des fichiers .wav est introuvable."

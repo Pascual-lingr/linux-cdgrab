@@ -1,0 +1,14 @@
+# Idioma Ucraniano para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Натисніть ENTER, щоб продовжити..."
+lingr10Audio432Hz_MSG2="=================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 — КОНВЕРТЕР АУДІОЧАСТОТИ В 432 Гц"
+lingr10Audio432Hz_MSG4="Каталог із .wav-файлами для конвертації:"
+lingr10Audio432Hz_MSG5="Конвертація аудіочастоти в 432 Гц..."
+lingr10Audio432Hz_MSG6="Виконання"
+lingr10Audio432Hz_MSG7="Аудіо конвертовано в 432 Гц"
+lingr10Audio432Hz_MSG8="Помилка під час конвертації в 432 Гц"
+lingr10Audio432Hz_MSG9="Каталог із .wav файлами не вдалося знайти"

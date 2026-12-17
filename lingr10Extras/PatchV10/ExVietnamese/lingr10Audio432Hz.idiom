@@ -1,0 +1,14 @@
+# Idioma Vietnamita para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Nhấn ENTER để tiếp tục..."
+lingr10Audio432Hz_MSG2="================================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 - CÔNG CỤ CHUYỂN ĐỔI TẦN SỐ ÂM THANH SANG 432 Hz"
+lingr10Audio432Hz_MSG4="Thư mục chứa các tệp .wav cần chuyển đổi:"
+lingr10Audio432Hz_MSG5="Đang chuyển đổi tần số âm thanh sang 432 Hz..."
+lingr10Audio432Hz_MSG6="Đang thực thi"
+lingr10Audio432Hz_MSG7="Đã chuyển đổi âm thanh sang 432 Hz"
+lingr10Audio432Hz_MSG8="Lỗi khi chuyển đổi sang 432 Hz"
+lingr10Audio432Hz_MSG9="Không tìm thấy thư mục chứa các tệp .wav"

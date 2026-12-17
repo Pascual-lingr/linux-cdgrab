@@ -1,0 +1,14 @@
+# Idioma Finés para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Paina ENTER jatkaaksesi ..."
+lingr10Audio432Hz_MSG2="====================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – ÄÄNEN TAAJUUDEN MUUNNIN 432 Hz:iin"
+lingr10Audio432Hz_MSG4="Muunnettavia .wav tiedostoja sisältävä hakemisto:"
+lingr10Audio432Hz_MSG5="Muunnetaan äänen taajuutta 432 Hz:iin..."
+lingr10Audio432Hz_MSG6="Suoritetaan"
+lingr10Audio432Hz_MSG7="Ääni on muunnettu 432 Hz:iin"
+lingr10Audio432Hz_MSG8="Virhe muunnettaessa 432 Hz:iin"
+lingr10Audio432Hz_MSG9=".wav tiedostojen hakemistoa ei löydy."

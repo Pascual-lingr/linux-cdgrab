@@ -1,0 +1,14 @@
+# Idioma Griego para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Πατήστε ENTER για συνέχεια..."
+lingr10Audio432Hz_MSG2="========================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – ΜΕΤΑΤΡΟΠΕΑΣ ΣΥΧΝΟΤΗΤΑΣ ΗΧΟΥ ΣΕ 432 Hz"
+lingr10Audio432Hz_MSG4="Κατάλογος αρχείων .wav προς μετατροπή:"
+lingr10Audio432Hz_MSG5="Μετατροπή συχνότητας ήχου σε 432 Hz..."
+lingr10Audio432Hz_MSG6="Εκτέλεση"
+lingr10Audio432Hz_MSG7="Ο ήχος μετατράπηκε σε 432 Hz"
+lingr10Audio432Hz_MSG8="Σφάλμα κατά τη μετατροπή σε 432 Hz"
+lingr10Audio432Hz_MSG9="Ο κατάλογος των αρχείων .wav δεν είναι δυνατόν να εντοπιστεί."

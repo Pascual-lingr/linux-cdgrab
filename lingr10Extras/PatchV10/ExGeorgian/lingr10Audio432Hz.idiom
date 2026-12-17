@@ -1,0 +1,14 @@
+# Idioma Georgiano para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="გააგრძელეთ ENTER ის დაჭერით..."
+lingr10Audio432Hz_MSG2="========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 — აუდიოს 432 ჰერც სიხშირეზე გარდამქმნელი"
+lingr10Audio432Hz_MSG4="გარდასაქმნელი .wav ფაილების საქაღალდე:"
+lingr10Audio432Hz_MSG5="აუდიო სიხშირის 432 ჰერცზე გარდაქმნა..."
+lingr10Audio432Hz_MSG6="შესრულება"
+lingr10Audio432Hz_MSG7="აუდიო გარდაქმნილია 432 ჰერცზე"
+lingr10Audio432Hz_MSG8="შეცდომა 432 ჰერცზე გარდაქმნისას"
+lingr10Audio432Hz_MSG9=".wav ფაილების საქაღალდე ვერ მოიძებნა."

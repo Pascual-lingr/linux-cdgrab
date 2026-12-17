@@ -1,0 +1,14 @@
+# Idioma Húngaro para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Nyomja meg az ENTER billentyűt a folytatáshoz..."
+lingr10Audio432Hz_MSG2="=========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 HANGFREKVENCIA-ÁTALAKÍTÓ 432 Hz-re"
+lingr10Audio432Hz_MSG4="Konvertálandó .wav fájlokat tartalmazó könyvtár:"
+lingr10Audio432Hz_MSG5="Hangfrekvencia átalakítása 432 Hz-re..."
+lingr10Audio432Hz_MSG6="Végrehajtás"
+lingr10Audio432Hz_MSG7="A hanganyag átalakítva 432 Hz-re"
+lingr10Audio432Hz_MSG8="Hiba történt a 432 Hz-re történő átalakítás során"
+lingr10Audio432Hz_MSG9="A .wav fájlokat tartalmazó könyvtár nem található."

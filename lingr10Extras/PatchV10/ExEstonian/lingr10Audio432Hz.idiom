@@ -1,0 +1,15 @@
+# Idioma Estonio para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Jätkamiseks vajutage ENTER..."
+lingr10Audio432Hz_MSG2="=============================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 helimuundur 432 Hz sagedusele"
+lingr10Audio432Hz_MSG4="Teisendatavate .wav failide kataloog:"
+lingr10Audio432Hz_MSG5="Helisageduse teisendamine 432 Hz peale..."
+lingr10Audio432Hz_MSG6="Käivitamine"
+lingr10Audio432Hz_MSG7="Heli on teisendatud 432 Hz sagedusele"
+lingr10Audio432Hz_MSG8="Viga 432 Hz sagedusele teisendamisel"
+lingr10Audio432Hz_MSG9=".wav failide kataloogi ei leita."
+

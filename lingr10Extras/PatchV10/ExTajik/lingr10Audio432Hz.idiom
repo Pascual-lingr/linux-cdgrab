@@ -1,0 +1,14 @@
+# Idioma Tayiko para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Барои идома додан тугмаи ENTER-ро пахш кунед..."
+lingr10Audio432Hz_MSG2="=========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 — Табдилдиҳандаи басомади аудио ба 432 Гс"
+lingr10Audio432Hz_MSG4="Ҷузвдони файлҳои .wav барои табдилдиҳӣ:"
+lingr10Audio432Hz_MSG5="Табдилдиҳии басомади аудио ба 432 Гс..."
+lingr10Audio432Hz_MSG6="Иҷро шуда истодааст"
+lingr10Audio432Hz_MSG7="Аудио ба 432 Гс табдил дода шуд"
+lingr10Audio432Hz_MSG8="Хатогӣ ҳангоми табдилдиҳӣ ба 432 Гс"
+lingr10Audio432Hz_MSG9="Ҷузвдони файлҳои .wav ёфт нашуд."

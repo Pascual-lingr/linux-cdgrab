@@ -1,0 +1,14 @@
+# Idioma Coreano para el parche de conversionde audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="계속하려면 ENTER 키를 누르세요..."
+lingr10Audio432Hz_MSG2="==========================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 오디오-432Hz 주파수 변환기"
+lingr10Audio432Hz_MSG4="변환할 .wav 파일이 들어 있는 디렉토리:"
+lingr10Audio432Hz_MSG5="오디오 주파수를 432Hz로 변환 중..."
+lingr10Audio432Hz_MSG6="실행 중"
+lingr10Audio432Hz_MSG7="오디오가 432Hz로 변환되었습니다"
+lingr10Audio432Hz_MSG8="432Hz로 변환하는 중 오류가 발생했습니다"
+lingr10Audio432Hz_MSG9=".wav 파일이 들어 있는 디렉토리를 찾을 수 없습니다."

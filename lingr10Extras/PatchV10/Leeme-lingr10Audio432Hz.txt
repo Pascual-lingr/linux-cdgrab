@@ -1,0 +1,15 @@
+lingr10Audio432Hz.sh ver 0.1 --> 28/11/2026
+
+path de ejecución: /usr/share/linux-cdgrab/parches/lingr10Audio432Hz.sh
+
+fichero de idioma: 
+
+/usr/share/linux-cdgrab/lcdgrabAPI_idiom/${IDIOM}/lcdgrabparches_idiom/lingr10Audio432Hz.idiom
+
+donde IDIOM = Español, EspDefNA, Catala, English, ExAfrikaans, ExAlbanian, ExAmaric, ExArmenian, ExAzerbaijani, ExBelarusian, ExBosnian, ExBulgarian, ExChinese, ExCroatian, ExCzech, ExDanish, ExDutch, ExEsperanto, ExEstonian, ExFinnish, ExFrench, ExGeorgian, ExGerman, ExGreek, ExHungarian, ExIcelandic, ExItalian, ExJapanese, ExKazakh, ExKorean, ExLao, ExLatvian, ExLithuanian, ExLuxembourgish, ExMongolian, ExNorwegian, ExPolish, ExPortuguese, ExRomanian, ExSerbian, ExSinghalese, ExSlovak, ExSlovenian, ExSpanishEn, ExSwahili, ExSwedish, ExTajik, ExTamazightTifinagh, ExThai, ExTibetan, ExTigrinya, ExTurkish, ExUkrainian, ExVietnamese  y .defecidiom
+
+Soporte para la conversión de audio en linux-cdgrab 1.0
+Parche para convertir la frecuencia de sonido de un archivo .wav a 432 Hz 
+
+Pascual Martínez Cruz --> pascual89@hotmail.com
+Distribuir bajo la misma licencia que Linux-cdgrab 1.0 (GPL v2)

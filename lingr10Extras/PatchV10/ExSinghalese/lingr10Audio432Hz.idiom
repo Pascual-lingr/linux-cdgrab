@@ -1,0 +1,14 @@
+# Idioma Cingalés para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="ඉදිරියට යාමට ENTER ඔබන්න..."
+lingr10Audio432Hz_MSG2="==========================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 ශ්‍රව්‍ය-432Hz සංඛ්‍යාත පරිවර්තකය"
+lingr10Audio432Hz_MSG4="පරිවර්තනය කළ යුතු .wav ගොනු සහිත නාමාවලිය:"
+lingr10Audio432Hz_MSG5="ශ්‍රව්‍ය සංඛ්‍යාතය 432 Hz වෙත පරිවර්තනය කරමින් පවතී..."
+lingr10Audio432Hz_MSG6="ක්‍රියාත්මක කරමින් පවතී"
+lingr10Audio432Hz_MSG7="ශ්‍රව්‍යය 432 Hz වෙත පරිවර්තනය කරන ලදී"
+lingr10Audio432Hz_MSG8="432 Hz වෙත පරිවර්තනය කිරීමේදී දෝෂයක් ඇති විය"
+lingr10Audio432Hz_MSG9=".wav ගොනු සහිත නාමාවලිය සොයාගත නොහැක."

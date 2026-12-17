@@ -1,0 +1,14 @@
+# Idioma Chino Simplificado para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="按回车键继续……"
+lingr10Audio432Hz_MSG2="=================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 音频转换工具（转换为 432 Hz 频率）"
+lingr10Audio432Hz_MSG4="待转换 .wav 文件所在的目录："
+lingr10Audio432Hz_MSG5="正在将音频频率转换为 432 Hz..."
+lingr10Audio432Hz_MSG6="正在执行"
+lingr10Audio432Hz_MSG7="音频已转换为 432 Hz"
+lingr10Audio432Hz_MSG8="转换为 432 Hz 时出错"
+lingr10Audio432Hz_MSG9="找不到 .wav 文件所在的目录。"

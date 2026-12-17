@@ -1,0 +1,15 @@
+# Idioma Letón para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Nospiediet ENTER, lai turpinātu..."
+lingr10Audio432Hz_MSG2="========================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 AUDIO FREKVENCES PĀRVEIDOTĀJS UZ 432 Hz"
+lingr10Audio432Hz_MSG4=".wav failu direktorija konvertēšanai:"
+lingr10Audio432Hz_MSG5="Audio frekvences pārveidošana uz 432 Hz..."
+lingr10Audio432Hz_MSG6="Izpilda"
+lingr10Audio432Hz_MSG7="Audio pārveidots uz 432 Hz"
+lingr10Audio432Hz_MSG8="Kļūda, pārveidojot uz 432 Hz"
+lingr10Audio432Hz_MSG9=".wav failu direktoriju nevar atrast."
+

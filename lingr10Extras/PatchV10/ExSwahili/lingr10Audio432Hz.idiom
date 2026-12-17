@@ -1,0 +1,14 @@
+# Idioma Suajili para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Bonyeza ENTER ili kuendelea..."
+lingr10Audio432Hz_MSG2="======================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 KIBADILISHA MASafa YA SAUTI KUWA 432Hz"
+lingr10Audio432Hz_MSG4="Saraka ya faili za .wav za kubadilisha:"
+lingr10Audio432Hz_MSG5="Inabadilisha masafa ya sauti kuwa 432 Hz..."
+lingr10Audio432Hz_MSG6="Inatekeleza"
+lingr10Audio432Hz_MSG7="Sauti imebadilishwa kuwa 432 Hz"
+lingr10Audio432Hz_MSG8="Hitilafu wakati wa kubadilisha hadi 432 Hz"
+lingr10Audio432Hz_MSG9="Saraka ya faili za .wav haikuweza kupatikana."

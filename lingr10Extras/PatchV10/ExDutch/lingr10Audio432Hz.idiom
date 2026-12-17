@@ -1,0 +1,14 @@
+# Idioma Neerlandés para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Druk op ENTER om door te gaan..."
+lingr10Audio432Hz_MSG2="======================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 AUDIO NAAR 432 Hz FREQUENTIE OMZETTER"
+lingr10Audio432Hz_MSG4="Map met .wav bestanden die moeten worden geconverteerd:"
+lingr10Audio432Hz_MSG5="Audio frequentie wordt omgezet naar 432 Hz..."
+lingr10Audio432Hz_MSG6="Bezig met uitvoeren"
+lingr10Audio432Hz_MSG7="Audio is omgezet naar 432 Hz"
+lingr10Audio432Hz_MSG8="Fout bij het omzetten naar 432 Hz"
+lingr10Audio432Hz_MSG9="De map met .wav bestanden kan niet worden gevonden."

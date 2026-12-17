@@ -1,0 +1,14 @@
+# Idioma Rumano para el parche de conversionde audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Apăsați ENTER pentru a continua..."
+lingr10Audio432Hz_MSG2="========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – CONVERTOR DE FRECVENȚĂ AUDIO LA 432 Hz"
+lingr10Audio432Hz_MSG4="Directorul cu fișiere .wav de convertit:"
+lingr10Audio432Hz_MSG5="Se convertește frecvența audio la 432 Hz..."
+lingr10Audio432Hz_MSG6="Se execută"
+lingr10Audio432Hz_MSG7="Audio convertit la 432 Hz"
+lingr10Audio432Hz_MSG8="Eroare la conversia la 432 Hz"
+lingr10Audio432Hz_MSG9="Directorul cu fișiere .wav nu poate fi găsit."

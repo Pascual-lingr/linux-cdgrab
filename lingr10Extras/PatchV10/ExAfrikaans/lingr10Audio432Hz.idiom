@@ -1,0 +1,14 @@
+# Idioma Afrikaans para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Gemini AI.
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Druk ENTER om voort te gaan ..."
+lingr10Audio432Hz_MSG2="======================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 OUDIO OMSKAKELAAR NA 432 Hz FREKWENSIE"
+lingr10Audio432Hz_MSG4="Gids van .wav lêers om om te skakel:"
+lingr10Audio432Hz_MSG5="Skakel oudiofrekwensie om na 432 Hz..."
+lingr10Audio432Hz_MSG6="Voer uit"
+lingr10Audio432Hz_MSG7="Oudio omgeskakel na 432 Hz"
+lingr10Audio432Hz_MSG8="Fout met omskakeling na 432 Hz"
+lingr10Audio432Hz_MSG9="Die .wav lêergids is nie gevind nie."

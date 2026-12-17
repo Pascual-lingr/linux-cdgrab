@@ -1,0 +1,14 @@
+# Idioma Amárico para el parche de conversionde audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="ለመቀጠል ENTER ን ይጫኑ..."
+lingr10Audio432Hz_MSG2="================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 ኦዲዮን ወደ 432 Hz ድግግሞሽ የሚቀይር ሶፍትዌር"
+lingr10Audio432Hz_MSG4="ለመቀየር የ.wav ፋይሎች የሚገኙበት ማውጫ፦"
+lingr10Audio432Hz_MSG5="የኦዲዮ ድግግሞሹን ወደ 432 Hz በመቀየር ላይ..."
+lingr10Audio432Hz_MSG6="በማከናወን ላይ"
+lingr10Audio432Hz_MSG7="ኦዲዮው ወደ 432 Hz ተቀይሯል"
+lingr10Audio432Hz_MSG8="ወደ 432 Hz በመቀየር ሂደት ላይ ስህተት ተከስቷል"
+lingr10Audio432Hz_MSG9="የ.wav ፋይሎች ማውጫ ሊገኝ አልቻለም።"

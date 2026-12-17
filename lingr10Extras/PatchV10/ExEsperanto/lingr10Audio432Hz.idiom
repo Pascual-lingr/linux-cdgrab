@@ -1,0 +1,14 @@
+# Idioma Esperanto para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Premu ENTER por daŭrigi..."
+lingr10Audio432Hz_MSG2="========================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 AŬDIO KONVERTILO AL FREKVENCO DE 432 Hz"
+lingr10Audio432Hz_MSG4="Dosierujo de konvertendaj .wav dosieroj:"
+lingr10Audio432Hz_MSG5="Konvertado de aŭdio frekvenco al 432 Hz..."
+lingr10Audio432Hz_MSG6="Plenumado"
+lingr10Audio432Hz_MSG7="Aŭdio konvertita al 432 Hz"
+lingr10Audio432Hz_MSG8="Eraro dum konvertado al 432 Hz"
+lingr10Audio432Hz_MSG9="La dosierujo de .wav dosieroj ne estas trovebla."

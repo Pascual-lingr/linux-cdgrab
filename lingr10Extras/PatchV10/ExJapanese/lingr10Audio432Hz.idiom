@@ -1,0 +1,14 @@
+# Idioma Japonés para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="ENTERキーを押して続行..."
+lingr10Audio432Hz_MSG2="================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 オーディオ周波数432Hz変換ツール"
+lingr10Audio432Hz_MSG4="変換対象の .wav ファイルが格納されたディレクトリ:"
+lingr10Audio432Hz_MSG5="オーディオ周波数を432Hzに変換中..."
+lingr10Audio432Hz_MSG6="実行中"
+lingr10Audio432Hz_MSG7="オーディオを432Hzに変換しました"
+lingr10Audio432Hz_MSG8="432Hzへの変換中にエラーが発生しました"
+lingr10Audio432Hz_MSG9=".wav ファイルのディレクトリが見つかりません。"

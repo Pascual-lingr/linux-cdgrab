@@ -1,0 +1,14 @@
+# Idioma Turco para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Devam etmek için ENTER tuşuna basın..."
+lingr10Audio432Hz_MSG2="==============================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 SES 432 Hz FREKANS DÖNÜŞTÜRÜCÜ"
+lingr10Audio432Hz_MSG4="Dönüştürülecek .wav dosyalarının bulunduğu dizin:"
+lingr10Audio432Hz_MSG5="Ses frekansı 432 Hz'e dönüştürülüyor..."
+lingr10Audio432Hz_MSG6="Çalıştırılıyor"
+lingr10Audio432Hz_MSG7="Ses 432 Hz e dönüştürüldü"
+lingr10Audio432Hz_MSG8="432 Hz e dönüştürme sırasında hata oluştu"
+lingr10Audio432Hz_MSG9=".wav dosyalarının bulunduğu dizin bulunamadı."

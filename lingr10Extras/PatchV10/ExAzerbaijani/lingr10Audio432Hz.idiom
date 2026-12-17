@@ -1,0 +1,14 @@
+# Idioma Azerbaiyano para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Davam etmək üçün ENTER düyməsini basın..."
+lingr10Audio432Hz_MSG2="==============================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – AUDİO FAYLLARI 432 Hz TEZLİYİNƏ ÇEVİRƏN ALƏT"
+lingr10Audio432Hz_MSG4="Çevriləcək .wav fayllarının qovluğu:"
+lingr10Audio432Hz_MSG5="Audio tezliyi 432 Hz ə çevrilir..."
+lingr10Audio432Hz_MSG6="İcra edilir"
+lingr10Audio432Hz_MSG7="Audio 432 Hz ə çevrildi"
+lingr10Audio432Hz_MSG8="432 Hz ə çevrilmə zamanı xəta baş verdi"
+lingr10Audio432Hz_MSG9=".wav faylları üçün qovluq tapılmadı."

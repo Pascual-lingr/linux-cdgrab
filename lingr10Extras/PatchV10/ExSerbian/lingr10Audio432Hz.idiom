@@ -1,0 +1,14 @@
+# Idioma Serbio para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Притисните ENTER за наставак..."
+lingr10Audio432Hz_MSG2="======================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – ПРЕТВАРАЧ АУДИО ФРЕКВЕНЦИЈЕ У 432 Hz"
+lingr10Audio432Hz_MSG4="Директоријум са .wav датотекама за конвертовање:"
+lingr10Audio432Hz_MSG5="Конвертовање аудио фреквенције у 432 Hz..."
+lingr10Audio432Hz_MSG6="Извршавање"
+lingr10Audio432Hz_MSG7="Аудио је конвертован у 432 Hz"
+lingr10Audio432Hz_MSG8="Грешка при конверзији у 432 Hz"
+lingr10Audio432Hz_MSG9="Директоријум са .wav датотекама није пронађен."

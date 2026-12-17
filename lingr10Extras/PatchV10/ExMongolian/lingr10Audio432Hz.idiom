@@ -1,0 +1,14 @@
+# Idioma Mongol para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Үргэлжлүүлэхийн тулд ENTER товчийг дарна уу..."
+lingr10Audio432Hz_MSG2="====================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 АУДИОГ 432 Гц ДАВТАМЖ РУУ ХӨРВҮҮЛЭГЧ"
+lingr10Audio432Hz_MSG4="Хөрвүүлэх .wav файлууд байрлах лавлах:"
+lingr10Audio432Hz_MSG5="Аудио давтамжийг 432 Гц руу хөрвүүлж байна..."
+lingr10Audio432Hz_MSG6="Гүйцэтгэж байна"
+lingr10Audio432Hz_MSG7="Аудиог 432 Гц руу амжилттай хөрвүүллээ"
+lingr10Audio432Hz_MSG8="432 Гц руу хөрвүүлэх явцад алдаа гарлаа"
+lingr10Audio432Hz_MSG9=".wav файлууд байрлах лавлах олдсонгүй."

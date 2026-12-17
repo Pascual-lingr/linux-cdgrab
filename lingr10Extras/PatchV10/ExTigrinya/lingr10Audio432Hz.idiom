@@ -1,0 +1,14 @@
+# Idioma Tigriña para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="ንምቕጻል ENTER ንጽቀጥ..."
+lingr10Audio432Hz_MSG2="============================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 ድምጺ ምቕያር ናብ 432 ሄርዝ ፍሪኩዌንሲ"
+lingr10Audio432Hz_MSG4="ማህደር ናይ .wav ፋይላት ንምቕያር፤"
+lingr10Audio432Hz_MSG5="ፍሪኩዌንሲ ድምጺ ናብ 432 ሄርዝ ምቕያር..."
+lingr10Audio432Hz_MSG6="ምፍጻም"
+lingr10Audio432Hz_MSG7="ድምጺ ናብ 432 ሄርዝ ተቐይሩ"
+lingr10Audio432Hz_MSG8="ናብ 432 ሄርዝ ኣብ ምቕያር ጌጋ"
+lingr10Audio432Hz_MSG9="ናይ .wav ፋይላት ማህደር ክርከብ ኣይክእልን።"

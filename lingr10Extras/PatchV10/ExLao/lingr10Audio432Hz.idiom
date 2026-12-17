@@ -1,0 +1,14 @@
+# Idioma Lao para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="ກົດປຸ່ມ ENTER ເພື່ອສືບຕໍ່..."
+lingr10Audio432Hz_MSG2="============================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 ໂປຣແກຣມປ່ຽນຄວາມຖີ່ສຽງເປັນ 432 Hz"
+lingr10Audio432Hz_MSG4="ໂຟນເດີທີ່ເກັບໄຟລ໌ .wav ເພື່ອທຳການປ່ຽນຮູບແບບ:"
+lingr10Audio432Hz_MSG5="ກຳລັງປ່ຽນຄວາມຖີ່ສຽງເປັນ 432 Hz..."
+lingr10Audio432Hz_MSG6="ກຳລັງດຳເນີນການ"
+lingr10Audio432Hz_MSG7="ປ່ຽນສຽງເປັນ 432 Hz ສຳເລັດແລ້ວ"
+lingr10Audio432Hz_MSG8="ເກີດຂໍ້ຜິດພາດໃນຂະນະປ່ຽນເປັນ 432 Hz"
+lingr10Audio432Hz_MSG9="ບໍ່ພົບໂຟນເດີທີ່ເກັບໄຟລ໌ .wav ດັ່ງກ່າວ."

@@ -1,0 +1,13 @@
+# Idioma Catala per al patch de conversió d'audio a 432 Hz
+# Distribuire baix la mateixa llicéncia da linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Premi INTRO per continuar ..."
+lingr10Audio432Hz_MSG2="========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 CONVERSOR D'AUDIO A FREQÜÈNCIA DA 432 Hz"
+lingr10Audio432Hz_MSG4="Directori d'arxius .wav per convertre:"
+lingr10Audio432Hz_MSG5="Convertint freqüència d'audio a 432 Hz..."
+lingr10Audio432Hz_MSG6="Executant"
+lingr10Audio432Hz_MSG7="Audio convertit a 432 Hz"
+lingr10Audio432Hz_MSG8="Error al convertre a 432 Hz"
+lingr10Audio432Hz_MSG9="No es troba el directori d'arxius .wav"

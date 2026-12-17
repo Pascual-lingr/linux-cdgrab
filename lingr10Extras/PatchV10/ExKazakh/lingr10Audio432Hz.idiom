@@ -1,0 +1,14 @@
+# Idioma Kazajo para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Жалғастыру үшін ENTER пернесін басыңыз..."
+lingr10Audio432Hz_MSG2="======================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 АУДИОНЫ 432 Гц ЖИІЛІККЕ ӨЗГЕРТУ ҚҰРАЛЫ"
+lingr10Audio432Hz_MSG4="Түрлендірілетін .wav файлдары орналасқан бума:"
+lingr10Audio432Hz_MSG5="Аудио жиілігі 432 Гц ке өзгертілуде..."
+lingr10Audio432Hz_MSG6="Орындалуда"
+lingr10Audio432Hz_MSG7="Аудио 432 Гц ке өзгертілді"
+lingr10Audio432Hz_MSG8="432 Гц ке өзгерту кезінде қате орын алды"
+lingr10Audio432Hz_MSG9=".wav файлдары орналасқан бума табылмады."

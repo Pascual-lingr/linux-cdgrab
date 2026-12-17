@@ -29,6 +29,7 @@ Complementos implementados:
    Por soporte al desarrollo. 
    (usado Google Translate, usado Chat GPT).
    
+-> Parche para convertir archivos de audio a frecuencia de 432 Hz.
 -> Parche para formatear memorias flash y archivos vacíos en F2FS.
 -> Parche para convertir imágenes .nrg en .iso
 -> Parche para formatear dispositivos y archivos vacíos en ReiserFS.

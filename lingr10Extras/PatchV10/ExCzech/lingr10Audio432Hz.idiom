@@ -1,0 +1,14 @@
+# Idioma Checo para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Pro pokračování stiskněte ENTER..."
+lingr10Audio432Hz_MSG2="======================================================"
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 – PŘEVODNÍK ZVUKU NA FREKVENCI 432 Hz"
+lingr10Audio432Hz_MSG4="Adresář se soubory .wav k převodu:"
+lingr10Audio432Hz_MSG5="Převod zvukové frekvence na 432 Hz..."
+lingr10Audio432Hz_MSG6="Provádění"
+lingr10Audio432Hz_MSG7="Zvuk převeden na 432 Hz"
+lingr10Audio432Hz_MSG8="Chyba při převodu na 432 Hz"
+lingr10Audio432Hz_MSG9="Adresář se soubory .wav se nepodařilo najít."

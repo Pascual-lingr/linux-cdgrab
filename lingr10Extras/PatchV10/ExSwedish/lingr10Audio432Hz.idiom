@@ -1,0 +1,14 @@
+# Idioma Sueco para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Tryck på ENTER för att fortsätta..."
+lingr10Audio432Hz_MSG2="=========================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 FREKVENSKONVERTERARE FÖR LJUD TILL 432 Hz"
+lingr10Audio432Hz_MSG4="Mapp med .wav filer som ska konverteras:"
+lingr10Audio432Hz_MSG5="Konverterar ljudfrekvens till 432 Hz..."
+lingr10Audio432Hz_MSG6="Utför"
+lingr10Audio432Hz_MSG7="Ljudet har konverterats till 432 Hz"
+lingr10Audio432Hz_MSG8="Fel vid konvertering till 432 Hz"
+lingr10Audio432Hz_MSG9="Mappen med .wav filer kan inte hittas."

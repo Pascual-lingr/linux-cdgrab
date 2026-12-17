@@ -1,0 +1,14 @@
+# Idioma Tibetano para el parche de conversion de audio a 432 Hz
+# Traducción experimental, generado con Google Translate
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="བཙུགས་ན་མུ་མཐུད་དུ་མནན་ན།"
+lingr10Audio432Hz_MSG2="==========================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 སྒྲ་-ནས་-432Hz བསྐྱར་ཟློས་སྒྱུར་ཆས།"
+lingr10Audio432Hz_MSG4=".wav ཡིག་ཆའི་སྣོད་ཐོ།"
+lingr10Audio432Hz_MSG5="སྒྲ་ཟློས་ཚད་432 Hzལ་བསྒྱུར།"
+lingr10Audio432Hz_MSG6="ལག་བསྟར་བྱེད་བཞིན་ཡོད།"
+lingr10Audio432Hz_MSG7="སྒྲ་དེ་432ཧར་ཛིར་བསྒྱུར་ཡོད།"
+lingr10Audio432Hz_MSG8="432 Hz ལ་སྒྱུར་སྐབས་ནོར་འཁྲུལ་བྱུང་བ།"
+lingr10Audio432Hz_MSG9=".wav ཡིག་ཆའི་སྣོད་ཐོ་འཚོལ་མི་ཐུབ།"

@@ -1,0 +1,14 @@
+# Idioma Albanés para el parche de conversionde audio a 432 Hz
+# Traducción experimental, generado con Google Gemini AI.
+# Distribuir bajo la misma licencia que linux-cdgrab 1.0 GPL v2
+# Pascual Martínez Cruz --> pascual89@hotmail.com
+
+lingr10Audio432Hz_MSG1="Shtypni ENTER për të vazhduar ..."
+lingr10Audio432Hz_MSG2="====================================================="
+lingr10Audio432Hz_MSG3="LINUX-CDGRAB 1.0 KONVERTUES AUDIO NË FREKUENCË 432 Hz"
+lingr10Audio432Hz_MSG4="Drejtoria e skedarëve .wav për t'u konvertuar:"
+lingr10Audio432Hz_MSG5="Duke konvertuar frekuencën e audios në 432 Hz..."
+lingr10Audio432Hz_MSG6="Duke u ekzekutuar"
+lingr10Audio432Hz_MSG7="Audioja u konvertua në 432 Hz"
+lingr10Audio432Hz_MSG8="Gabim gjatë konvertimit në 432 Hz"
+lingr10Audio432Hz_MSG9="Drejtoria e skedarëve .wav nuk u gjet."
