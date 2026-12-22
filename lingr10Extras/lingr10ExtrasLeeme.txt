@@ -1,7 +1,7 @@
 COMPLEMENTOS EXTRA PARA LINUX-CDGRAB 1.0
 ----------------------------------------
 
-Los complementos extra de la versión 1.0 de linux-cdrab corresponden con
+Los complementos extra de la versión 1.0 de linux-cdgrab corresponden con
 una serie de parches para la aplicación principal mas otras traducciones
 del idioma del interfaz generadas con un traductor.
 La instalación de estos será realizada en el directorio de instalación

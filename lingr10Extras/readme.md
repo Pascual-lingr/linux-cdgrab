@@ -1,59 +1,76 @@
-COMPLEMENTOS EXTRA PARA LINUX-CDGRAB 1.0
-----------------------------------------
-
-Los complementos extra de la versión 1.0 de linux-cdrab corresponden con
-una serie de parches para la aplicación principal mas otras traducciones
-del idioma del interfaz generadas con un traductor.
-La instalación de estos será realizada en el directorio de instalación
-existente de linux-cdgrab.
-
-Los idiomas experimentales se copiarán en /usr/share/linux-cdgrab/lcdgrabAPI_idiom
-Los parches se copiarán en /usr/share/linux-cdgrab/parches
-Los ficheros de idioma para los parches, seran copiados 
-en /usr/share/linux-cdgrab/lcdgrabAPI_idiom/*/lcdgrabparches_idiom
-El fichero lingr10ExtrasLeeme.txt se copiará en /usr/share/linux-cdgrab
-
-Complementos implementados:
----------------------------
-
--> Traducción experimental al Japonés, Chino simplificado,
-   Ruso, Alemán, Francés, Coreano, Griego, Tailandés, Portugués,
-   Italiano, Neerlandés, Noruego, Polaco, Checo, Sueco, Armenio,
-   Georgiano, Danés, Amárico, Tigriña, Vietnamita, Islandés,
-   Suajili, Lao, Luxemburgués, Lituano, Afrikáans, Ucraniano,
-   Turco, Húngaro, Bieloruso, Eslovaco, Azerbaiyano, Estonio,
-   Finés, Kazajo, Mongol, Tayiko, Tibetano, Croata, Bosnio,
-   Letón, Esloveno, Rumano, Serbio,Albanés, Tamazight Tifinagh,
-   Búlgaro Cingalés y Esperanto desde los archivos de Español.
-   Traducción experimental al Español desde idioma Inglés.
-   Por soporte al desarrollo. 
-   (usado Google Translate, usado Chat GPT).
-   
--> Parche para convertir archivos de audio a frecuencia de 432 Hz.
--> Parche para formatear memorias flash y archivos vacíos en F2FS.
--> Parche para convertir imágenes .nrg en .iso
--> Parche para formatear dispositivos y archivos vacíos en ReiserFS.
--> Actualización del parche LightScribe.
-
-NOTA:
-
-Las traducciones experimentales no se consideran oficiales,
-contienen errores de significado en contexto o traducción própia.
-Pueden llevar a confusión en el uso de las opciones del programa.
-Son traducciones generadas integramente por una IA o un traductor.
-Se nombran en directorios mediante el prefijo Ex y el nombre de
-idioma en inglés.
-
-No se recomienda el uso continuado de estas traducciones, tampoco
-se recomienda su uso en sistemas de producción.
-
-Quedan implementadas por soporte al desarrollo.
-Estudio del comportamiento de distintos caracteres bajo el shell.
-Realización de ajustes en los interfaces con ncurses y Qt.
-
-Licencia y creditos:
---------------------
-Distribuir bajo GPL v2 (www.gnu.org)
-Pascual Martínez Cruz, pascual89@hotmail.com
-
-
+**COMPLEMENTOS EXTRA PARA LINUX-CDGRAB 1.0**  
+Los complementos extra de la versiï¿½n 1.0 de linux-cdgrab corresponden con  
+Â   
+Â una serie de parches para la aplicaciï¿½n principal mas otras traducciones  
+Â   
+Â del idioma del interfaz generadas con un traductor.  
+Â   
+Â La instalaciï¿½n de estos serï¿½ realizada en el directorio de instalaciï¿½n  
+Â   
+Â existente de linux-cdgrab.  
+Los idiomas experimentales se copiarï¿½n en /usr/share/linux-cdgrab/lcdgrabAPI_idiom  
+Â   
+Â Los parches se copiarï¿½n en /usr/share/linux-cdgrab/parches  
+Â   
+Â Los ficheros de idioma para los parches, seran copiados  
+Â   
+Â en /usr/share/linux-cdgrab/lcdgrabAPI_idiom/\*/lcdgrabparches_idiom  
+Â   
+Â El fichero lingr10ExtrasLeeme.txt se copiarï¿½ en /usr/share/linux-cdgrab  
+**Complementos implementados:**  
+-> Traducciï¿½n experimental al Japonï¿½s, Chino simplificado,  
+Â   
+Â Ruso, Alemï¿½n, Francï¿½s, Coreano, Griego, Tailandï¿½s, Portuguï¿½s,  
+Â   
+Â Italiano, Neerlandï¿½s, Noruego, Polaco, Checo, Sueco, Armenio,  
+Â   
+Â Georgiano, Danï¿½s, Amï¿½rico, Tigriï¿½a, Vietnamita, Islandï¿½s,  
+Â   
+Â Suajili, Lao, Luxemburguï¿½s, Lituano, Afrikï¿½ans, Ucraniano,  
+Â   
+Â Turco, Hï¿½ngaro, Bieloruso, Eslovaco, Azerbaiyano, Estonio,  
+Â   
+Â Finï¿½s, Kazajo, Mongol, Tayiko, Tibetano, Croata, Bosnio,  
+Â   
+Â Letï¿½n, Esloveno, Rumano, Serbio,Albanï¿½s, Tamazight Tifinagh,  
+Â   
+Â Bï¿½lgaro Cingalï¿½s y Esperanto desde los archivos de Espaï¿½ol.  
+Â   
+Â Traducciï¿½n experimental al Espaï¿½ol desde idioma Inglï¿½s.  
+Â   
+Â Por soporte al desarrollo.  
+Â   
+Â (usado Google Translate, usado Chat GPT).  
+-> Parche para convertir archivos de audio a frecuencia de 432 Hz.  
+Â   
+Â -> Parche para formatear memorias flash y archivos vacï¿½os en F2FS.  
+Â   
+Â -> Parche para convertir imï¿½genes .nrg en .iso  
+Â   
+Â -> Parche para formatear dispositivos y archivos vacï¿½os en ReiserFS.  
+Â   
+Â -> Actualizaciï¿½n del parche LightScribe.  
+NOTA:  
+Las traducciones experimentales no se consideran oficiales,  
+Â   
+Â contienen errores de significado en contexto o traducciï¿½n prï¿½pia.  
+Â   
+Â Pueden llevar a confusiï¿½n en el uso de las opciones del programa.  
+Â   
+Â Son traducciones generadas integramente por una IA o un traductor.  
+Â   
+Â Se nombran en directorios mediante el prefijo Ex y el nombre de  
+Â   
+Â idioma en inglï¿½s.  
+No se recomienda el uso continuado de estas traducciones, tampoco  
+Â   
+Â se recomienda su uso en sistemas de producciï¿½n.  
+Quedan implementadas por soporte al desarrollo.  
+Â   
+Â Estudio del comportamiento de distintos caracteres bajo el shell.  
+Â   
+Â Realizaciï¿½n de ajustes en los interfaces con ncurses y Qt.  
+**Licencia y creditos:**  
+Distribuir bajo GPL v2 ([www.gnu.org)  
+Â   
+Â Pascual Martï¿½nez Cruz,](http://www.gnu.org "http://www.gnu.org") [pascual89@hotmail.com](mailto:pascual89@hotmail.com "mailto:pascual89@hotmail.com")  
